@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" width="400" height="64" viewBox="0 0 400 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="export-champ">
+<g id="champ">
+<path id="Vector" d="M0 63.5C5 59 17 44.5 30.5 36.5C44.5 28.5 62 21.5 82.5 16.5C102.5 11.5 127.5 8.5 153 6C178.5 3.5 208 2 235.5 1C262.5 0 290 0 317.5 0C345 0 386.5 1 400 1V63.5H0Z" fill="url(#paint0_linear_152_2)"/>
+</g>
+<g id="sillon">
+<path id="Vector_2" opacity="0.42" d="M176.5 4C141 20 47 42.5 26 63.5H37.5C60 42.5 149.5 20 179 4H176.5Z" fill="#A6E9C8"/>
+<path id="Vector_3" opacity="0.42" d="M202 4C170.5 20 86 42.5 64.5 63.5H76.5C99 42.5 179 20 204 4H202Z" fill="#A6E9C8"/>
+<path id="Vector_4" opacity="0.42" d="M227 3.5C200 20 124.5 42.5 103.5 63.5H115.5C137.5 42.5 208 20 229.5 3.5H227Z" fill="#A6E9C8"/>
+<path id="Vector_5" opacity="0.42" d="M252.5 3C229.5 20 163.5 42.5 142.5 63.5H154C176.5 42.5 237.5 20 254.5 3H252.5Z" fill="#A6E9C8"/>
+<path id="Vector_6" opacity="0.42" d="M277.5 2.5C259 20 202.5 42.5 181 63.5H193C215.5 42.5 267 20 280 2.5H277.5Z" fill="#A6E9C8"/>
+<path id="Vector_7" opacity="0.42" d="M303 2C288 20 241 42.5 220 63.5H232C254 42.5 296.5 20 305.5 2H303Z" fill="#A6E9C8"/>
+<path id="Vector_8" opacity="0.42" d="M328 1.5C317.5 20 280 42.5 259 63.5H270.5C293 42.5 326 20 330.5 1.5H328Z" fill="#A6E9C8"/>
+<path id="Vector_9" opacity="0.42" d="M353.5 1C347 20 319 42.5 297.5 63.5H309.5C332 42.5 355.5 20 356 1H353.5Z" fill="#A6E9C8"/>
+<path id="Vector_10" opacity="0.42" d="M379 0.5C376.5 20 357.5 42.5 336.5 63.5H348C370.5 42.5 384.5 20 381 0.5H379Z" fill="#A6E9C8"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_152_2" x1="0" y1="0" x2="0" y2="63.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4CCBAE"/>
+<stop offset="1" stop-color="#3D9A9C"/>
+</linearGradient>
+</defs>
+</svg>

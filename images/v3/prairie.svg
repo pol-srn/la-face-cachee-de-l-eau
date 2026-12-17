@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" width="400" height="58" viewBox="0 0 400 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="export-prairie">
+<g id="prairie">
+<path id="Vector" d="M0 1.5C9 1.5 35.5 1 53.5 1C71 1 89 1.5 106.5 1.5C124.5 1.5 142 1.5 160 1C178 1 195.5 0 213.5 0C231 0 249 1 266.5 1C284.5 1 304.5 0 320 0C335.5 0 346.5 0.5 360 1C373.5 1 393.5 0.5 400 0.5V57.5H0V1.5Z" fill="url(#paint0_linear_152_2)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_152_2" x1="0" y1="0" x2="0" y2="57.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A6E9C8"/>
+<stop offset="0.5" stop-color="#4CCBAE"/>
+<stop offset="1" stop-color="#3D9A9C"/>
+</linearGradient>
+</defs>
+</svg>

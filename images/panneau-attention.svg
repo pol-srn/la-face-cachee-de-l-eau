@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 372">
+  <defs>
+    <linearGradient id="bord" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="330">
+      <stop offset="0" stop-color="#FBB8CF"/>
+      <stop offset="1" stop-color="#B85E9E"/>
+    </linearGradient>
+    <linearGradient id="fond" gradientUnits="userSpaceOnUse" x1="0" y1="70" x2="0" y2="300">
+      <stop offset="0" stop-color="#FAEDB5"/>
+      <stop offset="1" stop-color="#FBD2C2"/>
+    </linearGradient>
+    <linearGradient id="signe" gradientUnits="userSpaceOnUse" x1="0" y1="112" x2="0" y2="296">
+      <stop offset="0" stop-color="#A98BE6"/>
+      <stop offset="1" stop-color="#4A5ABA"/>
+    </linearGradient>
+  </defs>
+  <polygon id="ombre" points="200.0,52.0 355.9,322.0 44.1,322.0" fill="#8B63D0" stroke="#8B63D0" stroke-width="48" stroke-linejoin="round"/>
+  <polygon id="bord-panneau" points="200.0,34.0 355.9,304.0 44.1,304.0" fill="url(#bord)" stroke="url(#bord)" stroke-width="48" stroke-linejoin="round"/>
+  <polygon id="fond-panneau" points="200.0,86.0 314.3,284.0 85.7,284.0" fill="url(#fond)" stroke="url(#fond)" stroke-width="26" stroke-linejoin="round"/>
+  <line id="barre" x1="200" y1="128" x2="200" y2="226" stroke="url(#signe)" stroke-width="30" stroke-linecap="round"/>
+  <circle id="point" cx="200" cy="274" r="17" fill="url(#signe)"/>
+</svg>

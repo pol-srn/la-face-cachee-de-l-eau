@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 696 1100">
+  <defs>
+    <linearGradient id="corps" x1="0.25" y1="0.1" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#ABF0EF"/>
+      <stop offset="1" stop-color="#4E89C2"/>
+    </linearGradient>
+  </defs>
+  <path d="M348 24 C 420 190 676 470 676 724 A 328 328 0 0 1 20 724 C 20 470 276 190 348 24 Z" fill="url(#corps)"/>
+  <path d="M348 24 C 420 190 676 470 676 724 A 328 328 0 0 1 392 1049 C 488 900 500 560 348 24 Z" fill="#2F4F9A" opacity="0.14"/>
+</svg>

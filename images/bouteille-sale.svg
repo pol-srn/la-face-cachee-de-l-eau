@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 1100">
+  <defs>
+    <clipPath id="dedans"><path d="M118 104 V 168 C 118 236 14 268 14 372 V 1006 Q 14 1062 70 1062 H 278 Q 334 1062 334 1006 V 372 C 334 268 230 236 230 168 V 104 Z"/></clipPath>
+    <linearGradient id="bouchon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E88EBA"/>
+      <stop offset="1" stop-color="#B85FA0"/>
+    </linearGradient>
+    <linearGradient id="haut" gradientUnits="userSpaceOnUse" x1="0" y1="320" x2="0" y2="690">
+      <stop offset="0" stop-color="#F9DFA9"/>
+      <stop offset="1" stop-color="#F0ADB7"/>
+    </linearGradient>
+    <linearGradient id="bas" gradientUnits="userSpaceOnUse" x1="0" y1="680" x2="0" y2="1062">
+      <stop offset="0" stop-color="#D49BC2"/>
+      <stop offset="1" stop-color="#9B7DB6"/>
+    </linearGradient>
+    <linearGradient id="microbe-rose" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EE8BBE"/>
+      <stop offset="1" stop-color="#8D5BD8"/>
+    </linearGradient>
+    <linearGradient id="microbe-vert" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#46D8B0"/>
+      <stop offset="1" stop-color="#8A60D4"/>
+    </linearGradient>
+    <linearGradient id="microbe-violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B08AEE"/>
+      <stop offset="1" stop-color="#8455CF"/>
+    </linearGradient>
+  </defs>
+  <ellipse id="ombre" cx="174" cy="1082" rx="168" ry="14" fill="#E7E4F6"/>
+  <path id="verre" d="M118 104 V 168 C 118 236 14 268 14 372 V 1006 Q 14 1062 70 1062 H 278 Q 334 1062 334 1006 V 372 C 334 268 230 236 230 168 V 104 Z" fill="#F7FBFD"/>
+  <g id="liquide" clip-path="url(#dedans)">
+    <path id="couche-haut" d="M0 330 C 60 312 120 322 180 334 S 290 318 348 306 V 1100 H 0 Z" fill="url(#haut)"/>
+    <path id="couche-bas" d="M0 690 C 70 668 150 676 220 692 S 310 700 348 690 V 1100 H 0 Z" fill="url(#bas)"/>
+    <g transform="translate(96 476) rotate(20)"><g id="bacille-1"><g class="cils" stroke="#8C5BD6" stroke-width="6" stroke-linecap="round"><line x1="-28.0" y1="-48.0" x2="-33.0" y2="-28.0"/><line x1="-24.0" y1="28.0" x2="-29.0" y2="48.0"/><line x1="-9.3" y1="-48.0" x2="-14.3" y2="-28.0"/><line x1="-5.3" y1="28.0" x2="-10.3" y2="48.0"/><line x1="9.3" y1="-48.0" x2="4.3" y2="-28.0"/><line x1="13.3" y1="28.0" x2="8.3" y2="48.0"/><line x1="28.0" y1="-48.0" x2="23.0" y2="-28.0"/><line x1="32.0" y1="28.0" x2="27.0" y2="48.0"/></g><rect x="-62.0" y="-34.0" width="124" height="68" rx="34.0" fill="url(#microbe-rose)"/></g></g>
+    <g transform="translate(250 600) rotate(-30)"><g id="bacille-2"><g class="cils" stroke="#8C5BD6" stroke-width="6" stroke-linecap="round"><line x1="-28.0" y1="-48.0" x2="-33.0" y2="-28.0"/><line x1="-24.0" y1="28.0" x2="-29.0" y2="48.0"/><line x1="-9.3" y1="-48.0" x2="-14.3" y2="-28.0"/><line x1="-5.3" y1="28.0" x2="-10.3" y2="48.0"/><line x1="9.3" y1="-48.0" x2="4.3" y2="-28.0"/><line x1="13.3" y1="28.0" x2="8.3" y2="48.0"/><line x1="28.0" y1="-48.0" x2="23.0" y2="-28.0"/><line x1="32.0" y1="28.0" x2="27.0" y2="48.0"/></g><rect x="-62.0" y="-34.0" width="124" height="68" rx="34.0" fill="url(#microbe-vert)"/></g></g>
+    <g transform="translate(110 800) rotate(40)"><g id="bacille-3"><g class="cils" stroke="#8C5BD6" stroke-width="6" stroke-linecap="round"><line x1="-28.0" y1="-48.0" x2="-33.0" y2="-28.0"/><line x1="-24.0" y1="28.0" x2="-29.0" y2="48.0"/><line x1="-9.3" y1="-48.0" x2="-14.3" y2="-28.0"/><line x1="-5.3" y1="28.0" x2="-10.3" y2="48.0"/><line x1="9.3" y1="-48.0" x2="4.3" y2="-28.0"/><line x1="13.3" y1="28.0" x2="8.3" y2="48.0"/><line x1="28.0" y1="-48.0" x2="23.0" y2="-28.0"/><line x1="32.0" y1="28.0" x2="27.0" y2="48.0"/></g><rect x="-62.0" y="-34.0" width="124" height="68" rx="34.0" fill="url(#microbe-violet)"/></g></g>
+    <g transform="translate(238 932) rotate(-10)"><g id="bacille-4"><g class="cils" stroke="#8C5BD6" stroke-width="6" stroke-linecap="round"><line x1="-29.0" y1="-47.0" x2="-34.0" y2="-27.0"/><line x1="-25.0" y1="27.0" x2="-30.0" y2="47.0"/><line x1="-9.7" y1="-47.0" x2="-14.7" y2="-27.0"/><line x1="-5.7" y1="27.0" x2="-10.7" y2="47.0"/><line x1="9.7" y1="-47.0" x2="4.7" y2="-27.0"/><line x1="13.7" y1="27.0" x2="8.7" y2="47.0"/><line x1="29.0" y1="-47.0" x2="24.0" y2="-27.0"/><line x1="33.0" y1="27.0" x2="28.0" y2="47.0"/></g><rect x="-62.0" y="-33.0" width="124" height="66" rx="33.0" fill="url(#microbe-rose)"/></g></g>
+    <circle id="coque-1" cx="214" cy="462" r="16" fill="#A8EBCF" stroke="#3E9A9C" stroke-width="8"/>
+    <circle id="coque-2" cx="68" cy="650" r="16" fill="#A8EBCF" stroke="#3E9A9C" stroke-width="8"/>
+    <circle id="coque-3" cx="268" cy="772" r="16" fill="#A8EBCF" stroke="#3E9A9C" stroke-width="8"/>
+    <circle id="coque-4" cx="160" cy="1000" r="16" fill="#A8EBCF" stroke="#3E9A9C" stroke-width="8"/>
+  </g>
+  <path id="contour" d="M118 104 V 168 C 118 236 14 268 14 372 V 1006 Q 14 1062 70 1062 H 278 Q 334 1062 334 1006 V 372 C 334 268 230 236 230 168 V 104 Z" fill="none" stroke="#B5DDF0" stroke-width="12" stroke-linejoin="round"/>
+  <rect id="bague" x="96" y="80" width="156" height="26" rx="13" fill="#B85FA0"/>
+  <rect id="bouchon-haut" x="104" y="0" width="140" height="84" rx="18" fill="url(#bouchon)"/>
+</svg>

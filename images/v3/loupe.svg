@@ -1,0 +1,20 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="export-loupe">
+<g id="verre">
+<path id="Vector" d="M3 120C3 88.9697 15.3267 59.2103 37.2685 37.2685C59.2103 15.3267 88.9697 3 120 3C151.03 3 180.79 15.3267 202.731 37.2685C224.673 59.2103 237 88.9697 237 120C237 151.03 224.673 180.79 202.731 202.731C180.79 224.673 151.03 237 120 237C88.9697 237 59.2103 224.673 37.2685 202.731C15.3267 180.79 3 151.03 3 120Z" fill="url(#paint0_linear_152_2)"/>
+</g>
+<g id="cercle">
+<path id="Vector_2" d="M3 120C3 99.5 8.5 79.5 18.5 61.5C29 43.5 43.5 29 61.5 18.5C79.5 8.5 99.5 3 120 3C140.5 3 160.5 8.5 178.5 18.5C196.5 29 211 43.5 221.5 61.5C231.5 79.5 237 99.5 237 120C237 140.5 231.5 160.5 221.5 178.5C211 196.5 196.5 211 178.5 221.5C160.5 231.5 140.5 237 120 237C99.5 237 79.5 231.5 61.5 221.5C43.5 211 29 196.5 18.5 178.5C8.5 160.5 3 140.5 3 120Z" stroke-width="5.85" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint1_linear_152_2)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_152_2" x1="3" y1="3" x2="3" y2="237" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F8F5FF"/>
+<stop offset="1" stop-color="#E4DDFF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_152_2" x1="3" y1="3" x2="3" y2="237" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A98AE6"/>
+<stop offset="1" stop-color="#8C63D2"/>
+</linearGradient>
+</defs>
+</svg>

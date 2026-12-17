@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La face cachée de l'eau</title>
+  <meta name="description" content="Un récit interactif en 3 actes pour découvrir l'eau qu'on consomme sans la voir, et les gestes pour la préserver. Données ADEME.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;display=block">
+  <link rel="stylesheet" href="css/style.css?v=12">
+  <link rel="icon" href="images/goutte.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="evitement" href="#acte-1">Aller au contenu</a>
+
+  <svg class="definitions" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="degrade-eau" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#A9E9EC"/>
+        <stop offset="0.45" stop-color="#6FCCD9"/>
+        <stop offset="1" stop-color="#4F9FC9"/>
+      </linearGradient>
+      <linearGradient id="degrade-jet" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#A3E6EB"/>
+        <stop offset="1" stop-color="#5AA6DC"/>
+      </linearGradient>
+      <linearGradient id="degrade-deversoir" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="44" y2="0">
+        <stop offset="0" stop-color="#A3E6EB"/>
+        <stop offset="1" stop-color="#5AA6DC"/>
+      </linearGradient>
+      <linearGradient id="degrade-inondation" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1100">
+        <stop offset="0" stop-color="#A9E9EC"/>
+        <stop offset="0.5" stop-color="#6FC3D8"/>
+        <stop offset="1" stop-color="#5A7FD0"/>
+      </linearGradient>
+      <linearGradient id="degrade-vapeur" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#CACBF7"/>
+        <stop offset="1" stop-color="#EDB6E8"/>
+      </linearGradient>
+      <linearGradient id="degrade-loupe" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#F8F5FF"/>
+        <stop offset="1" stop-color="#E6DDFB"/>
+      </linearGradient>
+      <linearGradient id="degrade-tube" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#B9C4FB"/>
+        <stop offset="0.55" stop-color="#B9C4FB"/>
+        <stop offset="0.55" stop-color="#8E98F1"/>
+        <stop offset="1" stop-color="#8E98F1"/>
+      </linearGradient>
+      <linearGradient id="degrade-sol" gradientUnits="userSpaceOnUse" x1="0" y1="440" x2="0" y2="900">
+        <stop offset="0" stop-color="#F49BB4"/>
+        <stop offset="0.55" stop-color="#E191C4"/>
+        <stop offset="1" stop-color="#B08AE0"/>
+      </linearGradient>
+      <linearGradient id="degrade-herbe" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#4CCBAE" stop-opacity="0"/>
+        <stop offset="0.35" stop-color="#4CCBAE"/>
+        <stop offset="1" stop-color="#4CCBAE"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <main>
+    <section class="acte" id="acte-1" data-acte="1" aria-labelledby="titre-acte-1">
+      <h2 class="masque" id="titre-acte-1">Acte 1 : le monde</h2>
+      <div class="acte__piste">
+
+        <article data-scene="titre-1" class="panneau panneau--titre" aria-label="Chargement, acte 1 : le monde">
+          <div class="scene">
+            <svg class="inondation" viewBox="0 0 1600 900" aria-hidden="true">
+              <defs>
+                <mask id="lettres-1" maskUnits="userSpaceOnUse" x="-3000" y="-3000" width="7600" height="7000">
+                  <rect class="inondation__plein" x="-3000" y="-3000" width="7600" height="7000"/>
+                  <text class="titre__lettres inondation__lettres" x="800" y="535">LE MONDE</text>
+                </mask>
+              </defs>
+              <g mask="url(#lettres-1)">
+                <g class="titre__niveau">
+                  <path class="titre__eau"/>
+                  <circle class="titre__bulle" cx="180" cy="300" r="8"/>
+                  <circle class="titre__bulle" cx="430" cy="420" r="6"/>
+                  <circle class="titre__bulle" cx="700" cy="260" r="9"/>
+                  <circle class="titre__bulle" cx="980" cy="380" r="7"/>
+                  <circle class="titre__bulle" cx="1230" cy="300" r="8"/>
+                  <circle class="titre__bulle" cx="1460" cy="430" r="6"/>
+                </g>
+              </g>
+            </svg>
+            <h1 class="pose texte texte--gras texte--marine texte--centre titre__site" style="--x:300;--y:210;--w:1000;--t:40">La face cachée de l'eau</h1>
+            <p class="pose texte texte--gras texte--marine texte--centre titre__acte" style="--x:500;--y:640;--w:600;--t:30">Acte 1</p>
+            <p class="pose texte texte--moyen texte--marine texte--centre titre__attente" style="--x:500;--y:690;--w:600;--t:22">Chargement…</p>
+          </div>
+        </article>
+
+        <article data-scene="terre" class="panneau" aria-label="71 % de la surface de la Terre est recouverte d'eau">
+          <div class="scene">
+            <canvas class="pose globe" style="--x:124;--y:80;--w:740;--h:740" aria-hidden="true"></canvas>
+            <img class="pose globe-secours" style="--x:124;--y:80;--w:740" src="images/v3/terre.svg" alt="La Terre">
+            <p class="pose texte texte--noir texte--marine terre__valeur" style="--x:930;--y:150;--w:650;--t:240"><span data-compteur="71">71</span> %</p>
+            <p class="pose texte texte--gras texte--marine" style="--x:940;--y:460;--w:640;--t:42">de la surface de la Terre<br><span class="texte--turquoise">est recouverte d'eau</span></p>
+          </div>
+        </article>
+
+        <article data-scene="verre" class="panneau" aria-label="97,5 % d'eau salée, 2,5 % d'eau douce">
+          <div class="scene">
+            <img class="pose verre" style="--x:600;--y:110;--w:400" src="images/v3/verre-eau-douce.svg" data-integrer="verre" alt="Un verre d'eau : une grande partie salée, une fine couche d'eau douce au fond">
+            <p class="pose texte texte--noir texte--marine texte--droite verre__sale" style="--x:40;--y:290;--w:500;--t:150"><span data-compteur="97.5">97,5</span> %</p>
+            <p class="pose texte texte--moyen texte--marine texte--droite" style="--x:40;--y:470;--w:500;--t:42">d'eau salée</p>
+            <p class="pose texte texte--noir texte--rouge verre__douce" style="--x:1080;--y:610;--w:500;--t:150"><span data-compteur="2.5">2,5</span> %</p>
+            <p class="pose texte texte--moyen texte--rouge" style="--x:1086;--y:790;--w:500;--t:42">d'eau douce</p>
+          </div>
+        </article>
+
+        <article data-scene="glaces" class="panneau" aria-label="68 % de l'eau douce est sous forme de calotte glaciaire">
+          <div class="scene">
+            <svg class="pose deversoir" style="--x:1026;--y:438;--w:60;--h:560" viewBox="0 0 60 560" aria-hidden="true">
+              <path class="deversoir__eau" d="M30 0 V 560"/>
+              <path class="deversoir__reflet" d="M24 6 V 560"/>
+            </svg>
+            <div class="ocean ocean--fond" style="--niveau:600" aria-hidden="true"></div>
+            <img class="pose iceberg" style="--x:556;--y:358;--w:525" src="images/v3/iceberg.svg" alt="Un iceberg surmonté d'un robinet qui coule dans l'océan">
+            <svg class="pose egouttoir" style="--x:1016;--y:440;--w:80;--h:180" viewBox="0 0 80 180" aria-hidden="true">
+              <path class="egouttoir__goutte" d="M40 8 C 45 16 50 22 50 29 A 10 10 0 0 1 30 29 C 30 22 35 16 40 8 Z"/>
+              <ellipse class="egouttoir__onde" cx="40" cy="160" rx="24" ry="5"/>
+            </svg>
+            <svg class="pose eclaboussure" style="--x:976;--y:520;--w:160;--h:200" viewBox="0 0 160 200" aria-hidden="true">
+              <ellipse class="eclaboussure__onde" cx="80" cy="80" rx="34" ry="7"/>
+              <ellipse class="eclaboussure__onde eclaboussure__onde--2" cx="80" cy="80" rx="34" ry="7"/>
+              <ellipse class="eclaboussure__ecume" cx="80" cy="80" rx="24" ry="6"/>
+              <circle class="eclaboussure__goutte" cx="72" cy="76" r="6"/>
+              <circle class="eclaboussure__goutte eclaboussure__goutte--2" cx="88" cy="76" r="5"/>
+              <circle class="eclaboussure__goutte eclaboussure__goutte--3" cx="80" cy="76" r="4"/>
+              <circle class="eclaboussure__bulle" cx="74" cy="110" r="6"/>
+              <circle class="eclaboussure__bulle eclaboussure__bulle--2" cx="90" cy="118" r="5"/>
+              <circle class="eclaboussure__bulle eclaboussure__bulle--3" cx="80" cy="128" r="4"/>
+            </svg>
+            <div class="ocean ocean--face" style="--niveau:600" aria-hidden="true"></div>
+            <img class="pose fleche-monte" style="--x:1240;--y:700;--w:44" src="images/fleche-montante.svg" alt="">
+            <img class="pose fleche-monte" style="--x:1320;--y:640;--w:44" src="images/fleche-montante.svg" alt="">
+            <img class="pose fleche-monte" style="--x:1400;--y:720;--w:44" src="images/fleche-montante.svg" alt="">
+            <img class="pose fleche-monte" style="--x:1480;--y:660;--w:44" src="images/fleche-montante.svg" alt="">
+            <p class="pose texte texte--noir texte--marine texte--centre" style="--x:500;--y:20;--w:600;--t:180"><span data-compteur="68">68</span> %</p>
+            <p class="pose texte texte--moyen texte--marine texte--centre" style="--x:300;--y:222;--w:1000;--t:44">sous forme de calotte glaciaire</p>
+            <p class="pose texte texte--gras texte--framboise" style="--x:70;--y:256;--w:420;--t:52">Fonte<br>des glaces</p>
+            <p class="pose texte texte--detail texte--marine" style="--x:70;--y:388;--w:430;--t:24">Avec le réchauffement, glaciers et calottes fondent&nbsp;: cette eau douce finit dans l'océan.</p>
+            <p class="pose texte texte--gras texte--turquoise" style="--x:1170;--y:256;--w:400;--t:52">Montée<br>des eaux</p>
+            <p class="pose texte texte--detail texte--marine" style="--x:1170;--y:388;--w:410;--t:24">Le niveau moyen des mers a déjà monté d'environ 20&nbsp;cm depuis 1900.</p>
+          </div>
+        </article>
+
+        <article data-scene="quiz" class="panneau" aria-label="Quiz : quelle part de l'eau douce est facile à exploiter ?">
+          <div class="scene">
+            <p class="pose texte texte--gras texte--marine texte--centre" style="--x:200;--y:46;--w:1200;--t:44">Quelle part d'eau douce est facile à exploiter ?</p>
+            <img class="pose homme" style="--x:658;--y:358;--w:284" src="images/v3/etre-humain.svg" alt="">
+            <p class="pose quiz__doute" style="--x:700;--y:228;--w:200;--h:120" aria-hidden="true"><span class="quiz__signe">?</span><span class="quiz__signe">?</span><span class="quiz__signe">?</span></p>
+            <img class="pose bulle-pensee" style="--x:648;--y:404;--w:26" src="images/bulle-petite.svg" alt="">
+            <img class="pose bulle-pensee" style="--x:594;--y:380;--w:40" src="images/bulle-moyenne.svg" alt="">
+            <img class="pose bulle-pensee" style="--x:926;--y:404;--w:26" src="images/bulle-petite.svg" alt="">
+            <img class="pose bulle-pensee" style="--x:966;--y:380;--w:40" src="images/bulle-moyenne.svg" alt="">
+            <button class="pose quiz__choix" style="--x:84;--y:120;--w:500" type="button" data-quiz aria-label="Répondre 30 %">
+              <img class="quiz__nuage" src="images/nuage-g.svg" alt="">
+              <span class="quiz__valeur">30 %</span>
+            </button>
+            <button class="pose quiz__choix" style="--x:1016;--y:120;--w:500" type="button" data-quiz aria-label="Répondre 50 %">
+              <img class="quiz__nuage" src="images/nuage-d.svg" alt="">
+              <span class="quiz__valeur">50 %</span>
+            </button>
+          </div>
+        </article>
+
+        <article data-scene="exploitable" class="panneau" aria-label="Seulement 0,3 % de l'eau douce est facilement exploitable">
+          <div class="scene">
+            <img class="pose homme" style="--x:292;--y:358;--w:284" src="images/v3/etre-humain.svg" alt="">
+            <p class="pose texte texte--noir texte--framboise" style="--x:700;--y:200;--w:860;--t:240"><span data-compteur="0.3">0,3</span> %</p>
+            <p class="pose texte texte--gras texte--marine" style="--x:716;--y:492;--w:700;--t:56">seulement</p>
+            <p class="pose texte texte--moyen texte--marine" style="--x:716;--y:572;--w:800;--t:42">facilement exploitable</p>
+            <p class="pose texte texte--detail texte--marine" style="--x:716;--y:650;--w:720;--t:28">C'est l'eau des lacs et des rivières. Le reste est gelé dans les glaces ou enfoui sous terre, difficile à atteindre.</p>
+          </div>
+        </article>
+
+        <article data-scene="agriculture" class="panneau" aria-label="70 % de l'eau douce est utilisée pour l'agriculture">
+          <div class="scene">
+            <img class="pose homme" style="--x:292;--y:358;--w:284" src="images/v3/etre-humain.svg" alt="">
+            <div class="groupe ferme">
+              <img class="pose plein prairie" style="--y:600;--h:140" src="images/v3/prairie.svg" alt="">
+              <span class="pose plein sol-ferme" style="--y:690" aria-hidden="true"></span>
+              <img class="pose champ" style="--x:-200;--y:690;--w:2000;--h:330" src="images/v3/champ.svg" alt="">
+              <img class="pose grange" style="--x:930;--y:200;--w:700" src="images/grange.svg" alt="">
+              <div class="groupe convoi">
+                <img class="pose" style="--x:40;--y:552;--w:390" src="images/v3/remorque.svg" alt="">
+                <svg class="pose fumee" style="--x:770;--y:290;--w:90;--h:150" viewBox="0 0 90 150" aria-hidden="true">
+                  <circle class="fumee__bouffee" cx="45" cy="132" r="13"/>
+                  <circle class="fumee__bouffee" cx="45" cy="132" r="13"/>
+                  <circle class="fumee__bouffee" cx="45" cy="132" r="13"/>
+                </svg>
+                <img class="pose tracteur" style="--x:420;--y:396;--w:520" src="images/v3/tracteur.svg" data-integrer="tracteur" alt="Un tracteur, sa remorque et une ferme">
+              </div>
+            </div>
+            <p class="pose texte texte--noir texte--marine" style="--x:84;--y:20;--w:560;--t:190"><span data-compteur="70">70</span> %</p>
+            <div class="pose goutte-niveau" style="--x:640;--y:40;--w:132;--h:209" aria-hidden="true">
+              <img class="goutte-niveau__vide" src="images/goutte.svg" alt="">
+              <img class="goutte-niveau__plein" src="images/goutte.svg" alt="">
+            </div>
+            <p class="pose texte texte--moyen texte--marine" style="--x:90;--y:236;--w:600;--t:40">de l'eau douce utilisée<br><span class="texte--gras texte--turquoise">pour l'agriculture</span></p>
+          </div>
+        </article>
+
+        <article data-scene="penurie" class="panneau" aria-label="4 milliards de personnes manquent d'eau au moins une fois par an">
+          <div class="scene">
+            <p class="pose texte texte--noir texte--marine texte--centre penurie__monde" style="--x:300;--y:6;--w:1000;--t:140">8 milliards</p>
+            <p class="pose texte texte--moyen texte--marine texte--centre penurie__monde" style="--x:300;--y:176;--w:1000;--t:36">d'êtres humains sur Terre</p>
+            <p class="pose texte texte--noir texte--framboise texte--centre penurie__manque" style="--x:300;--y:0;--w:1000;--t:140">4 milliards</p>
+            <p class="pose texte texte--moyen texte--marine texte--centre penurie__manque" style="--x:200;--y:166;--w:1200;--t:36">de personnes manquent d'eau au moins 1 fois par an</p>
+            <p class="pose texte texte--gras texte--framboise texte--centre penurie__part" style="--x:400;--y:214;--w:800;--t:40">soit 1 personne sur 2</p>
+            <svg class="pose separateur" style="--x:796;--y:280;--w:8;--h:600" viewBox="0 0 8 600" aria-hidden="true">
+              <line class="separateur__trait" x1="4" y1="0" x2="4" y2="600" pathLength="1"/>
+            </svg>
+            <img class="pose homme homme-gauche" style="--x:600;--y:318;--w:200" src="images/v3/etre-humain.svg" alt="">
+            <img class="pose homme homme-rose" style="--x:600;--y:318;--w:200" src="images/v3/etre-humain-rose.svg" alt="">
+            <img class="pose homme homme-droite" style="--x:800;--y:318;--w:200" src="images/v3/etre-humain.svg" alt="">
+            <img class="pose nuage nuage--gauche" style="--x:40;--y:220;--w:380" src="images/nuage-g.svg" alt="">
+            <img class="pose flotte goutte-gauche" style="--x:178;--y:262;--w:110" src="images/goutte-polluee.svg" alt="Une goutte d'eau polluée">
+            <img class="pose nuage nuage--droite" style="--x:1180;--y:220;--w:380" src="images/nuage-d.svg" alt="">
+            <img class="pose flotte goutte-droite" style="--x:1312;--y:262;--w:110" src="images/goutte.svg" alt="Une goutte d'eau propre">
+            <img class="pose bulle-pensee" style="--x:512;--y:376;--w:24" src="images/bulle-petite.svg" alt="">
+            <img class="pose bulle-pensee" style="--x:452;--y:396;--w:38" src="images/bulle-moyenne.svg" alt="">
+            <img class="pose bulle-pensee" style="--x:1064;--y:376;--w:24" src="images/bulle-petite.svg" alt="">
+            <img class="pose bulle-pensee" style="--x:1110;--y:396;--w:38" src="images/bulle-moyenne.svg" alt="">
+          </div>
+        </article>
+
+        <article data-scene="potable" class="panneau" aria-label="2,1 milliards de personnes n'ont pas accès à une eau potable">
+          <div class="scene">
+            <p class="pose texte texte--noir texte--marine" style="--x:90;--y:150;--w:800;--t:130"><span data-compteur="2.1">2,1</span> milliards</p>
+            <p class="pose texte texte--moyen texte--marine" style="--x:96;--y:326;--w:700;--t:40">de personnes n'ont pas accès</p>
+            <p class="pose texte texte--gras texte--framboise" style="--x:96;--y:388;--w:700;--t:40">à une eau potable<br>et sécurisée</p>
+            <img class="pose bouteille" style="--x:842;--y:112;--w:233" src="images/bouteille-sale.svg" data-integrer="bouteille" alt="Une bouteille d'eau contaminée par des bactéries">
+            <img class="pose danger" style="--x:1190;--y:380;--w:340" src="images/panneau-attention.svg" alt="">
+          </div>
+        </article>
+
+        <article data-scene="nappes" class="panneau" aria-label="2 milliards de personnes exposées aux glissements de terrain dus au pompage des nappes">
+          <div class="scene">
+            <svg class="pose colline" style="--x:0;--y:0;--w:1600;--h:900" viewBox="0 0 1600 900" aria-hidden="true">
+              <defs>
+                <clipPath id="colline-forme"><path class="colline__forme"/></clipPath>
+                <clipPath id="colline-herbe"><rect class="colline__zone-herbe" x="430" y="-400" width="3000" height="2000"/></clipPath>
+              </defs>
+              <path class="colline__terre colline__forme"/>
+              <g clip-path="url(#colline-forme)">
+                <path class="colline__peche colline__bord"/>
+                <path class="colline__herbe colline__bord" clip-path="url(#colline-herbe)"/>
+              </g>
+              <path class="colline__guide" d="M660 436 C 540 438 470 518 380 590 C 280 660 170 676 0 676 L -400 682"/>
+            </svg>
+            <img class="pose nappe" style="--x:740;--y:730;--w:700" src="images/nappe-propre.svg" alt="Une nappe d'eau souterraine qui se vide">
+            <svg class="pose forage" style="--x:860;--y:430;--w:420;--h:430" viewBox="0 0 420 430" aria-hidden="true">
+              <defs>
+                <linearGradient id="degrade-tuyau" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#DCE5FD"/>
+                  <stop offset="0.55" stop-color="#9AA3F2"/>
+                  <stop offset="1" stop-color="#5962E2"/>
+                </linearGradient>
+              </defs>
+              <g class="forage__tuyau">
+                <rect x="20" y="8" width="28" height="404" rx="6" fill="url(#degrade-tuyau)"/>
+                <rect x="14" y="8" width="40" height="18" rx="5" class="forage__collier"/>
+                <rect x="14" y="196" width="40" height="12" rx="4" class="forage__collier"/>
+                <rect x="12" y="400" width="44" height="18" rx="6" class="forage__collier"/>
+                <line class="forage__flux" x1="34" y1="36" x2="34" y2="398"/>
+              </g>
+              <g class="forage__tuyau">
+                <rect x="380" y="8" width="28" height="404" rx="6" fill="url(#degrade-tuyau)"/>
+                <rect x="374" y="8" width="40" height="18" rx="5" class="forage__collier"/>
+                <rect x="374" y="196" width="40" height="12" rx="4" class="forage__collier"/>
+                <rect x="372" y="400" width="44" height="18" rx="6" class="forage__collier"/>
+                <line class="forage__flux" x1="394" y1="36" x2="394" y2="398"/>
+              </g>
+            </svg>
+            <svg class="pose fumee fumee--usine" style="--x:1000;--y:40;--w:220;--h:150" viewBox="0 0 220 150" aria-hidden="true">
+              <circle class="fumee__bouffee" cx="40" cy="140" r="14"/>
+              <circle class="fumee__bouffee" cx="110" cy="122" r="16"/>
+              <circle class="fumee__bouffee" cx="180" cy="135" r="14"/>
+              <circle class="fumee__bouffee" cx="40" cy="140" r="12"/>
+              <circle class="fumee__bouffee" cx="110" cy="122" r="14"/>
+              <circle class="fumee__bouffee" cx="180" cy="135" r="12"/>
+            </svg>
+            <img class="pose usine" style="--x:866;--y:180;--w:520" src="images/usine-forage.svg" alt="Une usine qui pompe l'eau de la nappe">
+            <svg class="pose fissure" style="--x:776;--y:452;--w:100;--h:210" viewBox="0 0 100 210" aria-hidden="true">
+              <path class="fissure__ombre" d="M50 0 L64 0 L44 42 L70 86 L42 132 L58 172 L48 208 L46 208 L50 174 L30 132 L56 88 L30 42 Z"/>
+              <path class="fissure__fente" d="M48 0 L60 0 L40 42 L66 86 L38 132 L54 172 L46 206 L44 206 L46 174 L28 132 L52 88 L26 42 Z"/>
+              <path class="fissure__branche" d="M62 80 L80 96 L86 118"/>
+              <path class="fissure__branche" d="M34 128 L18 144 L14 162"/>
+              <path class="fissure__branche" d="M42 40 L22 30"/>
+            </svg>
+            <img class="pose roche" style="--x:120;--y:600;--w:150" src="images/roche-1.svg" alt="">
+            <img class="pose roche" style="--x:30;--y:622;--w:130" src="images/roche-2.svg" alt="">
+            <img class="pose roche" style="--x:-40;--y:640;--w:116" src="images/roche-3.svg" alt="">
+            <img class="pose roche" style="--x:64;--y:566;--w:110" src="images/roche-1.svg" alt="">
+            <img class="pose roche" style="--x:206;--y:640;--w:96" src="images/roche-3.svg" alt="">
+            <img class="pose roche" style="--x:-10;--y:584;--w:100" src="images/roche-2.svg" alt="">
+            <p class="pose texte texte--noir texte--marine" style="--x:80;--y:50;--w:700;--t:130"><span data-compteur="2">2</span> milliards</p>
+            <p class="pose texte texte--moyen texte--marine" style="--x:86;--y:210;--w:700;--t:36">de personnes exposées<br>aux glissements de terrain,<br><span class="texte--gras texte--framboise">dus au pompage des nappes</span></p>
+          </div>
+        </article>
+
+        <article data-scene="europe" class="panneau" aria-label="30 % du territoire européen en stress hydrique">
+          <div class="scene">
+            <canvas class="carte" aria-hidden="true"></canvas>
+            <img class="pose carte-secours" style="--x:720;--y:110;--w:720" src="images/v3/europe.svg" alt="Carte de l'Europe : l'Espagne, le Portugal, l'Italie, la Grèce, Chypre, Malte, la Bulgarie, la Croatie et la Slovénie sont en stress hydrique">
+            <p class="pose texte texte--noir texte--rouge" style="--x:96;--y:150;--w:620;--t:230"><span data-compteur="30">30</span> %</p>
+            <p class="pose texte texte--gras texte--marine" style="--x:104;--y:440;--w:620;--t:44">du territoire européen<br><span class="texte--rouge">en stress hydrique</span></p>
+          </div>
+        </article>
+
+        <article data-scene="france" class="panneau" aria-label="47 % de l'empreinte eau des Français vient de produits agricoles importés">
+          <div class="scene">
+            <canvas class="carte" aria-hidden="true"></canvas>
+            <img class="pose carte-secours" style="--x:480;--y:70;--w:560" src="images/v3/france.svg" alt="Carte de la France">
+            <p class="pose texte texte--noir texte--marine texte--centre" style="--x:546;--y:250;--w:460;--t:136"><span data-compteur="47">47</span> %</p>
+            <p class="pose texte texte--gras texte--marine texte--centre" style="--x:546;--y:406;--w:460;--t:46">importés</p>
+            <img class="pose produit" style="--x:80;--y:180;--w:190" src="images/coton.svg" alt="">
+            <p class="pose texte texte--gras texte--marine texte--centre produit__nom" style="--x:75;--y:470;--w:200;--t:40">Coton</p>
+            <img class="pose produit" style="--x:1310;--y:110;--w:220" src="images/sucre.svg" alt="">
+            <p class="pose texte texte--gras texte--marine texte--centre produit__nom" style="--x:1320;--y:300;--w:200;--t:40">Sucre</p>
+            <img class="pose produit" style="--x:1290;--y:470;--w:240" src="images/bol-de-riz.svg" alt="">
+            <p class="pose texte texte--gras texte--marine texte--centre produit__nom" style="--x:1310;--y:720;--w:200;--t:40">Riz</p>
+            <svg class="pose fleches" style="--x:0;--y:0;--w:1600;--h:900" viewBox="0 0 1600 900" aria-hidden="true">
+              <path class="fleches__trait" pathLength="1" d="M300 330 C 372 300, 452 316, 514 366"/>
+              <path class="fleches__trait" pathLength="1" d="M1290 214 C 1205 190, 1130 210, 1076 262"/>
+              <path class="fleches__trait" pathLength="1" d="M1282 590 C 1190 604, 1112 580, 1068 526"/>
+              <path class="fleches__pointe" d="M-26 -22 L 20 0 L -26 22 Z"/>
+              <path class="fleches__pointe" d="M-26 -22 L 20 0 L -26 22 Z"/>
+              <path class="fleches__pointe" d="M-26 -22 L 20 0 L -26 22 Z"/>
+            </svg>
+            <p class="pose texte texte--gras texte--marine texte--centre france__legende" style="--x:300;--y:792;--w:1000;--t:38">de l'empreinte eau des Français<br><span class="texte--moyen">vient de produits agricoles importés</span></p>
+          </div>
+        </article>
+
+        <article data-scene="secteurs" class="panneau" aria-label="L'eau douce en France, par secteur">
+          <div class="scene">
+            <p class="pose texte texte--noir texte--marine texte--centre secteurs__titre" style="--x:300;--y:36;--w:1000;--t:70">L'eau douce en France</p>
+            <img class="pose secteurs__icone" style="--x:96;--y:200;--w:150" src="images/v3/tracteur.svg" alt="">
+            <p class="pose texte texte--moyen texte--marine secteurs__nom" style="--x:272;--y:236;--w:380;--t:36">Agriculture</p>
+            <span class="pose barre barre--menthe" style="--x:660;--y:222;--w:644;--h:72" aria-hidden="true"></span>
+            <p class="pose texte texte--noir texte--marine secteurs__valeur" style="--x:1330;--y:222;--w:240;--t:56"><span data-compteur="58">58</span> %</p>
+            <img class="pose secteurs__icone" style="--x:110;--y:384;--w:120" src="images/v3/robinet-mural.svg" alt="">
+            <p class="pose texte texte--moyen texte--marine secteurs__nom" style="--x:272;--y:408;--w:380;--t:36">Eau potable</p>
+            <span class="pose barre barre--turquoise" style="--x:660;--y:394;--w:289;--h:72" aria-hidden="true"></span>
+            <p class="pose texte texte--noir texte--marine secteurs__valeur" style="--x:975;--y:394;--w:240;--t:56"><span data-compteur="26">26</span> %</p>
+            <img class="pose secteurs__icone" style="--x:110;--y:540;--w:130" src="images/centrale.svg" alt="">
+            <p class="pose texte texte--moyen texte--marine secteurs__nom" style="--x:272;--y:580;--w:380;--t:36">Centrales</p>
+            <span class="pose barre barre--lavande" style="--x:660;--y:566;--w:133;--h:72" aria-hidden="true"></span>
+            <p class="pose texte texte--noir texte--marine secteurs__valeur" style="--x:819;--y:566;--w:240;--t:56"><span data-compteur="12">12</span> %</p>
+            <img class="pose secteurs__icone" style="--x:100;--y:714;--w:150" src="images/usine.svg" alt="">
+            <p class="pose texte texte--moyen texte--marine secteurs__nom" style="--x:272;--y:752;--w:380;--t:36">Industrie</p>
+            <span class="pose barre barre--rose" style="--x:660;--y:738;--w:44;--h:72" aria-hidden="true"></span>
+            <p class="pose texte texte--noir texte--marine secteurs__valeur" style="--x:730;--y:738;--w:240;--t:56"><span data-compteur="4">4</span> %</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="acte" id="acte-2" data-acte="2" aria-labelledby="titre-acte-2">
+      <h2 class="masque" id="titre-acte-2">Acte 2 : l'invisible</h2>
+      <div class="acte__piste">
+
+        <article data-scene="titre-2" class="panneau panneau--titre" aria-label="Acte 2 : l'invisible">
+          <div class="scene">
+            <svg class="inondation" viewBox="0 0 1600 900" aria-hidden="true">
+              <defs>
+                <mask id="lettres-2" maskUnits="userSpaceOnUse" x="-3000" y="-3000" width="7600" height="7000">
+                  <rect class="inondation__plein" x="-3000" y="-3000" width="7600" height="7000"/>
+                  <text class="titre__lettres inondation__lettres" x="800" y="535">L'INVISIBLE</text>
+                </mask>
+              </defs>
+              <g mask="url(#lettres-2)">
+                <g class="titre__niveau">
+                  <path class="titre__eau"/>
+                  <circle class="titre__bulle" cx="180" cy="300" r="8"/>
+                  <circle class="titre__bulle" cx="430" cy="420" r="6"/>
+                  <circle class="titre__bulle" cx="700" cy="260" r="9"/>
+                  <circle class="titre__bulle" cx="980" cy="380" r="7"/>
+                  <circle class="titre__bulle" cx="1230" cy="300" r="8"/>
+                  <circle class="titre__bulle" cx="1460" cy="430" r="6"/>
+                </g>
+              </g>
+            </svg>
+            <p class="pose texte texte--gras texte--marine texte--centre titre__site" style="--x:300;--y:210;--w:1000;--t:40">La face cachée de l'eau</p>
+            <p class="pose texte texte--gras texte--marine texte--centre titre__acte" style="--x:500;--y:640;--w:600;--t:30">Acte 2</p>
+          </div>
+        </article>
+
+        <article data-scene="robinet" class="panneau" aria-label="Ce qu'on voit : 145 litres d'eau par jour et par personne">
+          <div class="scene">
+            <svg class="pose filet" style="--x:445;--y:500;--w:104;--h:900" viewBox="0 0 100 900" preserveAspectRatio="none" aria-hidden="true">
+              <rect class="filet__corps" width="100" height="900"/>
+              <line class="filet__reflet" x1="30" y1="0" x2="30" y2="900"/>
+              <line class="filet__reflet filet__reflet--fin" x1="72" y1="0" x2="72" y2="900"/>
+            </svg>
+            <img class="pose robinet" style="--x:17;--y:40;--w:550" src="images/v3/robinet-mural.svg" data-integrer="robinet" alt="Un robinet qui coule">
+            <span class="pose mur mur--gauche" style="--x:0;--w:20" aria-hidden="true"></span>
+            <p class="pose texte texte--gras texte--turquoise" style="--x:733;--y:80;--w:600;--t:48">Ce qu'on voit</p>
+            <p class="pose texte texte--noir texte--marine robinet__total" style="--x:722;--y:150;--w:860;--t:270"><span data-compteur="145">145</span> L</p>
+            <p class="pose texte texte--moyen texte--marine" style="--x:735;--y:440;--w:800;--t:48">par jour et par personne</p>
+            <p class="pose pastille" style="--x:733;--y:580;--t:40">dont 1 % pour boire</p>
+            <img class="pose verre-boire" style="--x:1330;--y:560;--w:92" src="images/verre-d-eau.svg" alt="">
+          </div>
+        </article>
+
+        <article data-scene="usages" class="panneau" aria-label="Où partent nos 145 litres par jour ?">
+          <div class="scene">
+            <svg class="pose anneau" style="--x:108;--y:200;--w:500;--h:500" viewBox="0 0 500 500" aria-hidden="true">
+              <circle class="anneau__part anneau__part--turquoise" cx="250" cy="250" r="190" pathLength="100" data-part="39" data-depart="0" data-usage="hygiene"/>
+              <circle class="anneau__part anneau__part--lavande" cx="250" cy="250" r="190" pathLength="100" data-part="22" data-depart="39" data-usage="linge"/>
+              <circle class="anneau__part anneau__part--rose" cx="250" cy="250" r="190" pathLength="100" data-part="20" data-depart="61" data-usage="wc"/>
+              <circle class="anneau__part anneau__part--menthe" cx="250" cy="250" r="190" pathLength="100" data-part="12" data-depart="81" data-usage="voiture"/>
+              <circle class="anneau__part anneau__part--framboise" cx="250" cy="250" r="190" pathLength="100" data-part="6" data-depart="93" data-usage="cuisine"/>
+              <circle class="anneau__part anneau__part--jaune" cx="250" cy="250" r="190" pathLength="100" data-part="1" data-depart="99" data-usage="boire"/>
+            </svg>
+            <p class="pose texte texte--noir texte--marine texte--centre anneau__total" style="--x:158;--y:370;--w:400;--t:100">145 L</p>
+            <p class="pose texte texte--moyen texte--marine texte--centre anneau__legende" style="--x:158;--y:478;--w:400;--t:36">par jour</p>
+            <button class="pose bulle bulle--turquoise" style="--x:688;--y:162;--w:226" type="button" data-usage="hygiene">
+              <img class="bulle__image" src="images/hygiene.svg" alt="">
+              <span class="bulle__valeur">39 %</span>
+              <span class="bulle__nom">Hygiène</span>
+            </button>
+            <button class="pose bulle bulle--lavande" style="--x:979;--y:162;--w:226" type="button" data-usage="linge">
+              <img class="bulle__image" src="images/linge-et-vaisselle.svg" alt="">
+              <span class="bulle__valeur">22 %</span>
+              <span class="bulle__nom">Linge et vaisselle</span>
+            </button>
+            <button class="pose bulle bulle--rose" style="--x:1270;--y:162;--w:226" type="button" data-usage="wc">
+              <img class="bulle__image" src="images/toilettes.svg" alt="">
+              <span class="bulle__valeur">20 %</span>
+              <span class="bulle__nom">WC</span>
+            </button>
+            <button class="pose bulle bulle--menthe" style="--x:688;--y:512;--w:226" type="button" data-usage="voiture">
+              <img class="bulle__image" src="images/voiture.svg" alt="">
+              <span class="bulle__valeur">12 %</span>
+              <span class="bulle__nom">Voiture, jardin et autres</span>
+            </button>
+            <button class="pose bulle bulle--framboise" style="--x:979;--y:512;--w:226" type="button" data-usage="cuisine">
+              <img class="bulle__image" src="images/cuisine.svg" alt="">
+              <span class="bulle__valeur">6 %</span>
+              <span class="bulle__nom">Cuisine</span>
+            </button>
+            <button class="pose bulle bulle--jaune" style="--x:1270;--y:512;--w:226" type="button" data-usage="boire">
+              <img class="bulle__image" src="images/verre-d-eau.svg" alt="">
+              <span class="bulle__valeur">1 %</span>
+              <span class="bulle__nom">Boisson</span>
+            </button>
+          </div>
+        </article>
+
+        <article data-scene="fuite" class="panneau" aria-label="Ce qu'on ne voit pas : 1 litre sur 5 est perdu dans les fuites">
+          <div class="scene">
+            <div class="groupe travelling">
+              <span class="pose interieur" style="--x:-1600;--w:2412" aria-hidden="true"></span>
+              <span class="pose mur-face" style="--x:-1600;--w:2412" aria-hidden="true"></span>
+              <svg class="pose canalisation" style="--x:0;--y:0;--w:812;--h:900" viewBox="0 0 812 900" aria-hidden="true">
+                <path class="canalisation__tube" d="M820 278 H 250 C 190 278, 137 331, 137 391 V 1000"/>
+                <path class="canalisation__ombre" d="M820 304 H 250 C 204 304, 163 345, 163 391 V 1000"/>
+                <rect class="canalisation__bague" x="372" y="214" width="56" height="128" rx="10"/>
+                <rect class="canalisation__bague" x="704" y="214" width="56" height="128" rx="10"/>
+                <rect class="canalisation__bague" x="73" y="476" width="128" height="50" rx="10"/>
+                <path class="canalisation__trou" d="M137 600 L150 640 L186 626 L162 658 L196 684 L156 686 L160 726 L137 694 L114 726 L118 686 L78 684 L112 658 L88 626 L124 640 Z"/>
+              </svg>
+              <svg class="pose jets" style="--x:0;--y:0;--w:812;--h:900" viewBox="0 0 812 900" aria-hidden="true">
+                <path class="jets__arc" pathLength="1" d="M152 662 C 178 636, 208 700, 217 940"/>
+                <path class="jets__arc" pathLength="1" d="M152 662 C 226 604, 346 672, 383 940"/>
+                <path class="jets__arc" pathLength="1" d="M152 662 C 262 584, 458 640, 500 940"/>
+                <path class="jets__arc" pathLength="1" d="M152 662 C 300 566, 590 618, 642 940"/>
+                <path class="jets__reflet" pathLength="1" d="M152 662 C 178 636, 208 700, 217 940"/>
+                <path class="jets__reflet" pathLength="1" d="M152 662 C 226 604, 346 672, 383 940"/>
+                <path class="jets__reflet" pathLength="1" d="M152 662 C 262 584, 458 640, 500 940"/>
+                <path class="jets__reflet" pathLength="1" d="M152 662 C 300 566, 590 618, 642 940"/>
+              </svg>
+              <p class="pose texte texte--gras texte--rose texte--centre" style="--x:200;--y:96;--w:520;--t:44">Ce qu'on ne voit pas</p>
+              <p class="pose texte texte--noir texte--blanc fuite__part" style="--x:276;--y:330;--w:440;--t:170">1/5</p>
+              <p class="pose texte texte--gras texte--rose fuite__legende" style="--x:284;--y:520;--w:500;--t:38">perdu dans les fuites</p>
+              <svg class="pose filet" style="--x:1240;--y:500;--w:104;--h:900" viewBox="0 0 100 900" preserveAspectRatio="none" aria-hidden="true">
+                <rect class="filet__corps" width="100" height="900"/>
+                <line class="filet__reflet" x1="30" y1="0" x2="30" y2="900"/>
+                <line class="filet__reflet filet__reflet--fin" x1="72" y1="0" x2="72" y2="900"/>
+              </svg>
+              <img class="pose robinet" style="--x:812;--y:40;--w:550" src="images/v3/robinet-mural.svg" data-integrer="robinet-fuite" alt="Un robinet dont le tuyau caché est percé">
+              <span class="pose goutte-chute" style="--x:1272;--y:520;--w:40;--h:62" aria-hidden="true"></span>
+              <p class="pose texte texte--gras texte--turquoise ce-qu-on-voit" style="--x:1528;--y:80;--w:600;--t:48">Ce qu'on voit</p>
+            </div>
+          </div>
+        </article>
+
+        <article data-scene="qualite" class="panneau" aria-label="92 % des prélèvements contiennent du TFA, 71 % des pesticides">
+          <div class="scene">
+            <p class="pose texte texte--noir texte--marine texte--centre qualite__titre" style="--x:200;--y:20;--w:1200;--t:62">Ce qu'on retrouve dans l'eau du robinet</p>
+            <img class="pose goutte" style="--x:125;--y:148;--w:327" src="images/goutte.svg" alt="Une goutte d'eau du robinet vue à la loupe : une molécule de TFA">
+            <svg class="pose loupe" style="--x:0;--y:40;--w:1600;--h:900" viewBox="0 0 1600 900" aria-hidden="true">
+              <g class="loupe__zoom">
+                <path class="loupe__cone" d="M358 492 L604 202 L858 417 L678 698 Z"/>
+                <line class="loupe__rayon" x1="358" y1="492" x2="604" y2="202"/>
+                <line class="loupe__rayon" x1="358" y1="492" x2="678" y2="698"/>
+                <circle class="loupe__verre" cx="858" cy="417" r="333"/>
+              </g>
+              <g class="molecule">
+                <line class="molecule__liaison" pathLength="1" x1="850" y1="282" x2="850" y2="420"/>
+                <line class="molecule__liaison" pathLength="1" x1="866" y1="282" x2="866" y2="420"/>
+                <line class="molecule__liaison" pathLength="1" x1="858" y1="442" x2="726" y2="552"/>
+                <line class="molecule__liaison" pathLength="1" x1="858" y1="442" x2="990" y2="552"/>
+                <g class="molecule__atome">
+                  <circle class="molecule__disque molecule__disque--framboise" cx="858" cy="250" r="40"/>
+                  <text class="molecule__lettre" x="858" y="262">O</text>
+                </g>
+                <g class="molecule__atome">
+                  <circle class="molecule__disque molecule__disque--lavande" cx="858" cy="442" r="26"/>
+                  <text class="molecule__lettre molecule__lettre--petite" x="858" y="451">C</text>
+                </g>
+                <g class="molecule__atome">
+                  <circle class="molecule__disque molecule__disque--turquoise" cx="700" cy="575" r="48"/>
+                  <text class="molecule__lettre" x="700" y="587">HO</text>
+                </g>
+                <g class="molecule__atome">
+                  <circle class="molecule__disque molecule__disque--menthe" cx="1016" cy="575" r="48"/>
+                  <text class="molecule__lettre" x="1016" y="587">CF<tspan class="molecule__indice" dy="8">3</tspan></text>
+                </g>
+              </g>
+            </svg>
+            <span class="pose goutte__point" style="--x:346;--y:520;--w:24;--h:24" aria-hidden="true"></span>
+            <p class="pose texte texte--noir texte--marine" style="--x:1236;--y:290;--w:360;--t:115"><span data-compteur="92">92</span> %</p>
+            <p class="pose texte texte--gras texte--turquoise" style="--x:1242;--y:426;--w:360;--t:34">de TFA</p>
+            <p class="pose texte texte--noir texte--framboise" style="--x:1236;--y:510;--w:360;--t:100">+ <span data-compteur="71">71</span> %</p>
+            <p class="pose texte texte--gras texte--framboise" style="--x:1242;--y:632;--w:360;--t:34">de pesticides</p>
+          </div>
+        </article>
+
+        <article data-scene="devine" class="panneau" aria-label="Devine combien de litres pour fabriquer un jean">
+          <div class="scene">
+            <p class="pose texte texte--gras texte--framboise" style="--x:120;--y:210;--w:600;--t:22">L'eau qu'on ne voit pas</p>
+            <h3 class="pose texte texte--noir texte--marine" style="--x:120;--y:250;--w:820;--t:66">Combien de litres pour fabriquer un jean&nbsp;?</h3>
+            <div class="pose devine" style="--x:120;--y:500;--w:640">
+              <label class="devine__etiquette" for="devine-jean">Ton estimation</label>
+              <output class="devine__bulle" for="devine-jean">10 000 L</output>
+              <input class="devine__curseur" id="devine-jean" type="range" min="0" max="50000" step="500" value="10000">
+              <span class="devine__bornes"><span>0 L</span><span>50 000 L</span></span>
+              <button class="bouton bouton--accent devine__bouton" type="button">Révéler la réponse</button>
+              <p class="devine__verdict" aria-live="polite"></p>
+            </div>
+            <span class="pose disque" style="--x:900;--y:130;--w:640" aria-hidden="true"></span>
+            <img class="pose flotte jean" style="--x:1035;--y:190;--w:370" src="images/jean.svg" alt="Un jean">
+          </div>
+        </article>
+
+        <article data-scene="ordinateur" class="panneau panneau--fil" aria-label="195 000 litres pour fabriquer un ordinateur">
+          <svg class="fil" viewBox="0 -900 1600 2700" aria-hidden="true">
+            <path class="fil__trace" d="M800 -900 V1800"/>
+          </svg>
+          <div class="scene">
+            <img class="pose ordinateur" style="--x:390;--y:150;--w:820" src="images/v3/ordinateur.svg" data-integrer="ordinateur" alt="Un ordinateur portable">
+            <p class="pose texte texte--noir texte--marine texte--centre fil__valeur ordinateur__valeur" style="--x:530;--y:250;--w:540;--t:90"><span data-compteur="195000">195 000</span> L</p>
+            <p class="pose texte texte--moyen texte--marine texte--centre fil__libelle ordinateur__libelle" style="--x:530;--y:372;--w:540;--t:30">pour un ordinateur</p>
+          </div>
+        </article>
+
+        <article data-scene="jean" class="panneau panneau--fil" aria-label="30 000 litres pour fabriquer un jean">
+          <svg class="fil" viewBox="0 -900 1600 2700" aria-hidden="true">
+            <path class="fil__trace" d="M800 -900 V1800"/>
+          </svg>
+          <div class="scene">
+            <img class="pose objet-fil" style="--x:570;--y:90;--w:460" src="images/jean.svg" alt="Un jean">
+            <p class="pose texte texte--noir texte--marine fil__valeur" style="--x:1066;--y:330;--w:520;--t:90"><span data-compteur="30000">30 000</span> L</p>
+            <p class="pose texte texte--gras texte--rouge fil__libelle" style="--x:1070;--y:446;--w:520;--t:40">pour un jean</p>
+          </div>
+        </article>
+
+        <article data-scene="riz" class="panneau panneau--fil" aria-label="14 000 litres pour un kilo de riz">
+          <svg class="fil" viewBox="0 -900 1600 2700" aria-hidden="true">
+            <path class="fil__trace" d="M800 -900 V1800"/>
+          </svg>
+          <div class="scene">
+            <div class="pose bol" style="--x:520;--y:220;--w:560;--h:544">
+              <img class="bol__image bol__riz" src="images/bol-de-riz.svg" alt="Un bol de riz">
+              <img class="bol__image bol__vide" src="images/bol-de-riz.svg" alt="">
+            </div>
+            <p class="pose texte texte--noir texte--marine fil__valeur" style="--x:1120;--y:360;--w:470;--t:80"><span data-compteur="14000">14 000</span> L</p>
+            <p class="pose texte texte--gras texte--rouge fil__libelle" style="--x:1124;--y:466;--w:470;--t:36">pour 1 kg de riz</p>
+          </div>
+        </article>
+
+        <article data-scene="burger" class="panneau panneau--fil" aria-label="380 litres pour un burger">
+          <svg class="fil" viewBox="0 -900 1600 2700" aria-hidden="true">
+            <path class="fil__trace" d="M800 -900 V1800"/>
+          </svg>
+          <div class="scene">
+            <img class="pose burger" style="--x:520;--y:200;--w:560" src="images/v3/burger.svg" data-integrer="burger" alt="Un burger">
+            <p class="pose texte texte--noir texte--marine fil__valeur" style="--x:1110;--y:360;--w:480;--t:100"><span data-compteur="380">380</span> L</p>
+            <p class="pose texte texte--gras texte--rouge fil__libelle" style="--x:1114;--y:486;--w:480;--t:40">pour un burger</p>
+          </div>
+        </article>
+
+        <article data-scene="cafe" class="panneau panneau--fil" aria-label="64 litres pour une tasse de café">
+          <svg class="fil" viewBox="0 -900 1600 2700" aria-hidden="true">
+            <path class="fil__trace" d="M800 -900 V1800"/>
+          </svg>
+          <div class="scene">
+            <img class="pose tasse" style="--x:530;--y:300;--w:560" src="images/tasse.svg" alt="Une tasse de café">
+            <svg class="pose vapeur" style="--x:707;--y:182;--w:200;--h:190" viewBox="0 0 200 190" aria-hidden="true">
+              <path class="vapeur__trait" pathLength="1" d="M40 190 C 20 162, 62 140, 40 112 C 20 86, 62 64, 40 36 C 32 24, 36 12, 40 4"/>
+              <path class="vapeur__trait" pathLength="1" d="M100 190 C 80 162, 122 140, 100 112 C 80 86, 122 64, 100 36 C 92 24, 96 12, 100 4"/>
+              <path class="vapeur__trait" pathLength="1" d="M160 190 C 140 162, 182 140, 160 112 C 140 86, 182 64, 160 36 C 152 24, 156 12, 160 4"/>
+            </svg>
+            <p class="pose texte texte--noir texte--marine fil__valeur" style="--x:1160;--y:380;--w:420;--t:110"><span data-compteur="64">64</span> L</p>
+            <p class="pose texte texte--gras texte--rouge fil__libelle" style="--x:1164;--y:516;--w:420;--t:40">pour un café</p>
+          </div>
+        </article>
+
+        <article data-scene="total" class="panneau panneau--fil" aria-label="4 000 à 8 000 litres d'eau cachée par jour">
+          <svg class="fil" viewBox="0 -900 1600 2700" aria-hidden="true">
+            <path class="fil__trace" d="M800 -900 V1800"/>
+            <circle class="fil__bout" cx="800" cy="256" r="16"/>
+          </svg>
+          <div class="scene">
+            <p class="pose texte texte--gras texte--framboise texte--centre" style="--x:400;--y:320;--w:800;--t:30">Au total, chaque jour</p>
+            <p class="pose texte texte--noir texte--rouge texte--centre total__valeur" style="--x:100;--y:366;--w:1400;--t:150">4 000 à 8 000 L</p>
+            <p class="pose texte texte--gras texte--marine texte--centre" style="--x:300;--y:550;--w:1000;--t:42">d'eau cachée dans ce que l'on mange et achète</p>
+            <p class="pose texte texte--moyen texte--marine texte--centre" style="--x:300;--y:620;--w:1000;--t:30">Bien plus que les 145 L qui coulent de nos robinets.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="acte" id="acte-3" data-acte="3" aria-labelledby="titre-acte-3">
+      <h2 class="masque" id="titre-acte-3">Acte 3 : agir</h2>
+      <div class="acte__piste">
+
+        <article data-scene="titre-3" class="panneau panneau--titre" aria-label="Acte 3 : agir">
+          <div class="scene">
+            <svg class="inondation" viewBox="0 0 1600 900" aria-hidden="true">
+              <defs>
+                <mask id="lettres-3" maskUnits="userSpaceOnUse" x="-3000" y="-3000" width="7600" height="7000">
+                  <rect class="inondation__plein" x="-3000" y="-3000" width="7600" height="7000"/>
+                  <text class="titre__lettres inondation__lettres" x="800" y="535">AGIR</text>
+                </mask>
+              </defs>
+              <g mask="url(#lettres-3)">
+                <g class="titre__niveau">
+                  <path class="titre__eau"/>
+                  <circle class="titre__bulle" cx="180" cy="300" r="8"/>
+                  <circle class="titre__bulle" cx="430" cy="420" r="6"/>
+                  <circle class="titre__bulle" cx="700" cy="260" r="9"/>
+                  <circle class="titre__bulle" cx="980" cy="380" r="7"/>
+                  <circle class="titre__bulle" cx="1230" cy="300" r="8"/>
+                  <circle class="titre__bulle" cx="1460" cy="430" r="6"/>
+                </g>
+              </g>
+            </svg>
+            <p class="pose texte texte--gras texte--marine texte--centre titre__site" style="--x:300;--y:210;--w:1000;--t:40">La face cachée de l'eau</p>
+            <p class="pose texte texte--gras texte--marine texte--centre titre__acte" style="--x:500;--y:640;--w:600;--t:30">Acte 3</p>
+          </div>
+        </article>
+
+        <article data-scene="compteur" class="panneau" aria-label="Le test du compteur : l'index a bougé sans utiliser d'eau ? Il y a une fuite.">
+          <div class="scene">
+            <svg class="pose tuyaux" style="--x:-400;--y:0;--w:2400;--h:900" viewBox="-400 0 2400 900" aria-hidden="true">
+              <path class="tuyau" d="M380 470 C 250 470, 200 520, 150 640 C 100 760, 40 900, -100 1000 L -400 1100"/>
+              <path class="tuyau__ombre" d="M380 492 C 262 492, 220 538, 172 650 C 124 766, 62 912, -80 1012 L -400 1120"/>
+              <path class="tuyau" d="M1220 470 C 1330 470, 1370 400, 1430 350 C 1480 312, 1530 306, 1620 306 L 2000 306"/>
+              <path class="tuyau__ombre" d="M1220 492 C 1336 492, 1386 420, 1444 372 C 1490 338, 1536 333, 1620 333 L 2000 333"/>
+            </svg>
+            <img class="pose compteur-image" style="--x:362;--y:192;--w:877" src="images/v3/compteur.svg" data-integrer="compteur" alt="Un compteur d'eau">
+            <p class="pose compteur" style="--x:640;--y:358;--w:320;--h:94" aria-live="off">
+              <span class="masque">Index du compteur : </span>
+              <span class="compteur__rouleau"><span class="compteur__bande">0 1 2 3 4 5 6 7 8 9 0</span></span>
+              <span class="compteur__rouleau"><span class="compteur__bande">0 1 2 3 4 5 6 7 8 9 0</span></span>
+              <span class="compteur__rouleau"><span class="compteur__bande">0 1 2 3 4 5 6 7 8 9 0</span></span>
+              <span class="compteur__rouleau"><span class="compteur__bande">0 1 2 3 4 5 6 7 8 9 0</span></span>
+              <span class="compteur__rouleau"><span class="compteur__bande">0 1 2 3 4 5 6 7 8 9 0</span></span>
+              <span class="compteur__rouleau compteur__rouleau--rouge"><span class="compteur__bande">0 1 2 3 4 5 6 7 8 9 0</span></span>
+            </p>
+            <p class="pose texte texte--noir texte--framboise texte--centre" style="--x:400;--y:30;--w:800;--t:72">Test du compteur</p>
+            <img class="pose astre astre--soleil" style="--x:70;--y:142;--w:220" src="images/soleil.svg" alt="">
+            <p class="pose texte texte--moyen texte--marine texte--centre astre astre--soleil" style="--x:60;--y:378;--w:240;--t:38">le matin</p>
+            <img class="pose astre astre--lune" style="--x:1318;--y:516;--w:180" src="images/lune.svg" alt="">
+            <p class="pose texte texte--moyen texte--marine texte--centre astre astre--lune" style="--x:1288;--y:724;--w:240;--t:38">et le soir</p>
+            <p class="pose texte texte--moyen texte--marine texte--centre verdict-compteur" style="--x:300;--y:786;--w:1000;--t:34">L'index a bougé sans utiliser d'eau ?<br><span class="texte--noir texte--framboise verdict-compteur__alerte">Il y a une fuite.</span></p>
+          </div>
+        </article>
+
+        <article data-scene="goutte" class="panneau" aria-label="Robinet qui goutte ? On répare !">
+          <div class="scene">
+            <svg class="pose tuyaux" style="--x:-1000;--y:0;--w:1300;--h:900" viewBox="-1000 0 1300 900" aria-hidden="true">
+              <path class="tuyau" d="M-1000 306 L 300 306"/>
+              <path class="tuyau__ombre" d="M-1000 333 L 300 333"/>
+            </svg>
+            <div class="groupe robinet-gouttes">
+              <div class="pose lottie" style="--x:680;--y:534;--w:120;--h:400" data-lottie="lottie/goutte.json" aria-hidden="true"></div>
+              <img class="pose robinet robinet--raccord" style="--x:268;--y:77;--w:534" src="images/v3/robinet-raccord.svg" alt="Un robinet qui goutte">
+            </div>
+            <img class="pose cle" style="--x:420;--y:172;--w:360" src="images/cle.svg" alt="">
+            <p class="pose texte texte--noir texte--marine" style="--x:850;--y:230;--w:720;--t:100">Robinet<br>qui goutte ?</p>
+            <p class="pose texte texte--noir texte--turquoise" style="--x:850;--y:500;--w:720;--t:80">On répare !</p>
+          </div>
+        </article>
+
+        <article data-scene="prevenir" class="panneau" aria-label="On voit une fuite ? On prévient !">
+          <div class="scene">
+            <p class="pose texte texte--noir texte--marine" style="--x:100;--y:220;--w:700;--t:100">On voit<br>une fuite ?</p>
+            <p class="pose texte texte--noir texte--framboise" style="--x:100;--y:520;--w:700;--t:100">On prévient !</p>
+            <div class="groupe groupe-telephone">
+              <img class="pose telephone" style="--x:966;--y:141;--w:285" src="images/v3/telephone.svg" alt="Un téléphone pour signaler la fuite">
+              <div class="pose ecran" style="--x:983;--y:158;--w:251;--h:527">
+                <svg class="pose filet ecran__filet" style="--x:138;--y:336;--w:28;--h:200" viewBox="0 0 100 900" preserveAspectRatio="none" aria-hidden="true">
+                  <rect class="filet__corps" width="100" height="900"/>
+                </svg>
+                <img class="pose ecran__robinet" style="--x:-40;--y:150;--w:220;--h:auto" src="images/v3/robinet-raccord.svg" alt="">
+              </div>
+              <svg class="pose ondes" style="--x:1250;--y:60;--w:170;--h:170" viewBox="0 0 170 170" aria-hidden="true">
+                <path class="ondes__arc" d="M20 110 A50 50 0 0 1 60 150"/>
+                <path class="ondes__arc" d="M26 66 A92 92 0 0 1 104 144"/>
+                <path class="ondes__arc" d="M32 22 A134 134 0 0 1 148 138"/>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <article data-scene="douche" class="panneau" aria-label="15 minutes de bain ? Non : 5 minutes de douche">
+          <div class="scene">
+            <p class="pose texte texte--noir texte--marine temps-long" style="--x:154;--y:70;--w:470;--t:130">15 min</p>
+            <svg class="pose biffure" style="--x:140;--y:100;--w:480;--h:80" viewBox="0 0 480 80" aria-hidden="true">
+              <line class="biffure__trait" pathLength="1" x1="10" y1="62" x2="440" y2="20"/>
+            </svg>
+            <p class="pose texte texte--noir texte--turquoise" style="--x:604;--y:70;--w:330;--t:130"><span data-compteur="5">5</span> min</p>
+            <svg class="pose bulles" style="--x:204;--y:330;--w:420;--h:200" viewBox="0 0 420 200" aria-hidden="true">
+              <circle class="bulles__bulle" cx="70" cy="180" r="11"/>
+              <circle class="bulles__bulle" cx="140" cy="186" r="8"/>
+              <circle class="bulles__bulle" cx="210" cy="180" r="13"/>
+              <circle class="bulles__bulle" cx="280" cy="186" r="9"/>
+              <circle class="bulles__bulle" cx="350" cy="180" r="11"/>
+              <circle class="bulles__bulle" cx="105" cy="190" r="7"/>
+            </svg>
+            <img class="pose baignoire" style="--x:174;--y:410;--w:480" src="images/baignoire.svg" alt="Une baignoire barrée">
+            <svg class="pose croix" style="--x:184;--y:400;--w:480;--h:460" viewBox="0 0 480 460" aria-hidden="true">
+              <line class="croix__trait" pathLength="1" x1="24" y1="20" x2="456" y2="440"/>
+              <line class="croix__trait" pathLength="1" x1="456" y1="20" x2="24" y2="440"/>
+            </svg>
+            <img class="pose fleche fleche--douche" style="--x:734;--y:400;--w:240" src="images/fleche-courbe.svg" alt="">
+            <svg class="pose pluie" style="--x:1294;--y:258;--w:156;--h:700" viewBox="0 0 170 700" preserveAspectRatio="none" aria-hidden="true">
+              <line class="pluie__goutte" x1="5.7" y1="0" x2="5.7" y2="79" style="--duree:0.65s;--delai:-0.07s"/>
+              <line class="pluie__goutte" x1="8.1" y1="0" x2="8.1" y2="56" style="--duree:0.55s;--delai:-0.15s"/>
+              <line class="pluie__goutte" x1="7.8" y1="0" x2="7.8" y2="50" style="--duree:0.59s;--delai:-0.25s"/>
+              <line class="pluie__goutte" x1="8.3" y1="0" x2="8.3" y2="84" style="--duree:0.53s;--delai:-0.39s"/>
+              <line class="pluie__goutte" x1="6.9" y1="0" x2="6.9" y2="83" style="--duree:0.62s;--delai:-0.55s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="17.7" y1="0" x2="17.7" y2="46" style="--duree:0.56s;--delai:-0.02s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="20.1" y1="0" x2="20.1" y2="72" style="--duree:0.61s;--delai:-0.14s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="19.1" y1="0" x2="19.1" y2="44" style="--duree:0.62s;--delai:-0.29s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="23.3" y1="0" x2="23.3" y2="49" style="--duree:0.63s;--delai:-0.41s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="19.1" y1="0" x2="19.1" y2="48" style="--duree:0.61s;--delai:-0.5s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="33.5" y1="0" x2="33.5" y2="48" style="--duree:0.67s;--delai:-0.08s"/>
+              <line class="pluie__goutte" x1="33.0" y1="0" x2="33.0" y2="47" style="--duree:0.6s;--delai:-0.2s"/>
+              <line class="pluie__goutte" x1="32.2" y1="0" x2="32.2" y2="84" style="--duree:0.56s;--delai:-0.28s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="33.6" y1="0" x2="33.6" y2="44" style="--duree:0.67s;--delai:-0.47s"/>
+              <line class="pluie__goutte" x1="33.2" y1="0" x2="33.2" y2="50" style="--duree:0.53s;--delai:-0.46s"/>
+              <line class="pluie__goutte" x1="50.2" y1="0" x2="50.2" y2="56" style="--duree:0.59s;--delai:-0.02s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="46.9" y1="0" x2="46.9" y2="68" style="--duree:0.54s;--delai:-0.14s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="47.7" y1="0" x2="47.7" y2="81" style="--duree:0.57s;--delai:-0.3s"/>
+              <line class="pluie__goutte" x1="48.5" y1="0" x2="48.5" y2="82" style="--duree:0.62s;--delai:-0.38s"/>
+              <line class="pluie__goutte" x1="47.4" y1="0" x2="47.4" y2="60" style="--duree:0.53s;--delai:-0.47s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="62.8" y1="0" x2="62.8" y2="48" style="--duree:0.54s;--delai:-0.04s"/>
+              <line class="pluie__goutte" x1="64.1" y1="0" x2="64.1" y2="67" style="--duree:0.62s;--delai:-0.14s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="65.4" y1="0" x2="65.4" y2="52" style="--duree:0.65s;--delai:-0.28s"/>
+              <line class="pluie__goutte" x1="65.9" y1="0" x2="65.9" y2="83" style="--duree:0.56s;--delai:-0.35s"/>
+              <line class="pluie__goutte" x1="66.1" y1="0" x2="66.1" y2="56" style="--duree:0.63s;--delai:-0.54s"/>
+              <line class="pluie__goutte" x1="75.3" y1="0" x2="75.3" y2="47" style="--duree:0.54s;--delai:-0.0s"/>
+              <line class="pluie__goutte" x1="76.2" y1="0" x2="76.2" y2="69" style="--duree:0.57s;--delai:-0.18s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="76.6" y1="0" x2="76.6" y2="55" style="--duree:0.66s;--delai:-0.35s"/>
+              <line class="pluie__goutte" x1="77.7" y1="0" x2="77.7" y2="83" style="--duree:0.62s;--delai:-0.4s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="76.0" y1="0" x2="76.0" y2="45" style="--duree:0.54s;--delai:-0.46s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="89.5" y1="0" x2="89.5" y2="62" style="--duree:0.58s;--delai:-0.05s"/>
+              <line class="pluie__goutte" x1="91.4" y1="0" x2="91.4" y2="72" style="--duree:0.67s;--delai:-0.2s"/>
+              <line class="pluie__goutte" x1="92.7" y1="0" x2="92.7" y2="52" style="--duree:0.61s;--delai:-0.32s"/>
+              <line class="pluie__goutte" x1="91.3" y1="0" x2="91.3" y2="63" style="--duree:0.67s;--delai:-0.4s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="92.1" y1="0" x2="92.1" y2="63" style="--duree:0.57s;--delai:-0.54s"/>
+              <line class="pluie__goutte" x1="106.8" y1="0" x2="106.8" y2="46" style="--duree:0.66s;--delai:-0.07s"/>
+              <line class="pluie__goutte" x1="108.3" y1="0" x2="108.3" y2="65" style="--duree:0.58s;--delai:-0.17s"/>
+              <line class="pluie__goutte" x1="108.8" y1="0" x2="108.8" y2="70" style="--duree:0.66s;--delai:-0.27s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="103.6" y1="0" x2="103.6" y2="68" style="--duree:0.58s;--delai:-0.35s"/>
+              <line class="pluie__goutte" x1="104.1" y1="0" x2="104.1" y2="51" style="--duree:0.67s;--delai:-0.62s"/>
+              <line class="pluie__goutte" x1="120.2" y1="0" x2="120.2" y2="81" style="--duree:0.59s;--delai:-0.04s"/>
+              <line class="pluie__goutte" x1="121.0" y1="0" x2="121.0" y2="76" style="--duree:0.53s;--delai:-0.15s"/>
+              <line class="pluie__goutte" x1="119.3" y1="0" x2="119.3" y2="51" style="--duree:0.6s;--delai:-0.29s"/>
+              <line class="pluie__goutte" x1="119.4" y1="0" x2="119.4" y2="44" style="--duree:0.58s;--delai:-0.36s"/>
+              <line class="pluie__goutte" x1="121.0" y1="0" x2="121.0" y2="65" style="--duree:0.62s;--delai:-0.53s"/>
+              <line class="pluie__goutte" x1="134.2" y1="0" x2="134.2" y2="60" style="--duree:0.56s;--delai:-0.03s"/>
+              <line class="pluie__goutte" x1="137.8" y1="0" x2="137.8" y2="57" style="--duree:0.58s;--delai:-0.16s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="133.1" y1="0" x2="133.1" y2="75" style="--duree:0.58s;--delai:-0.3s"/>
+              <line class="pluie__goutte" x1="132.7" y1="0" x2="132.7" y2="61" style="--duree:0.65s;--delai:-0.4s"/>
+              <line class="pluie__goutte" x1="137.8" y1="0" x2="137.8" y2="70" style="--duree:0.58s;--delai:-0.51s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="150.9" y1="0" x2="150.9" y2="83" style="--duree:0.59s;--delai:-0.01s"/>
+              <line class="pluie__goutte" x1="151.9" y1="0" x2="151.9" y2="46" style="--duree:0.63s;--delai:-0.15s"/>
+              <line class="pluie__goutte" x1="150.5" y1="0" x2="150.5" y2="80" style="--duree:0.53s;--delai:-0.22s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="146.8" y1="0" x2="146.8" y2="61" style="--duree:0.56s;--delai:-0.35s"/>
+              <line class="pluie__goutte" x1="150.4" y1="0" x2="150.4" y2="72" style="--duree:0.54s;--delai:-0.47s"/>
+              <line class="pluie__goutte" x1="163.2" y1="0" x2="163.2" y2="48" style="--duree:0.63s;--delai:-0.02s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="162.1" y1="0" x2="162.1" y2="44" style="--duree:0.64s;--delai:-0.18s"/>
+              <line class="pluie__goutte" x1="162.4" y1="0" x2="162.4" y2="66" style="--duree:0.61s;--delai:-0.32s"/>
+              <line class="pluie__goutte" x1="167.0" y1="0" x2="167.0" y2="54" style="--duree:0.58s;--delai:-0.41s"/>
+              <line class="pluie__goutte" x1="161.5" y1="0" x2="161.5" y2="68" style="--duree:0.55s;--delai:-0.47s"/>
+            </svg>
+            <img class="pose douche" style="--x:1050;--y:10;--w:409" src="images/v3/douche.svg" data-integrer="douche" alt="Une douche">
+          </div>
+        </article>
+
+        <article data-scene="gourde" class="panneau" aria-label="Des microplastiques dans l'eau en bouteille : on préfère la gourde et l'eau du robinet">
+          <div class="scene">
+            <svg class="pose microplastiques" style="--x:92;--y:194;--w:416;--h:592" viewBox="0 0 520 740" aria-hidden="true">
+              <circle class="microplastiques__grain" cx="250" cy="300" r="8"/>
+              <circle class="microplastiques__grain microplastiques__grain--lavande" cx="260" cy="380" r="7"/>
+              <circle class="microplastiques__grain" cx="240" cy="460" r="6"/>
+              <circle class="microplastiques__grain microplastiques__grain--lavande" cx="270" cy="260" r="9"/>
+              <circle class="microplastiques__grain" cx="250" cy="540" r="6"/>
+              <circle class="microplastiques__grain microplastiques__grain--lavande" cx="230" cy="420" r="7"/>
+              <circle class="microplastiques__grain" cx="280" cy="340" r="5"/>
+              <circle class="microplastiques__grain microplastiques__grain--lavande" cx="245" cy="500" r="5"/>
+              <circle class="microplastiques__grain" cx="265" cy="220" r="6"/>
+              <circle class="microplastiques__grain microplastiques__grain--lavande" cx="235" cy="600" r="6"/>
+            </svg>
+            <img class="pose bouteille" style="--x:180;--y:220;--w:170;--r:-12" src="images/bouteille-plastique.svg" alt="Une bouteille en plastique barrée">
+            <svg class="pose croix" style="--x:73;--y:245;--w:384;--h:480" viewBox="0 0 480 600" aria-hidden="true">
+              <line class="croix__trait" pathLength="1" x1="24" y1="24" x2="456" y2="576"/>
+              <line class="croix__trait" pathLength="1" x1="456" y1="24" x2="24" y2="576"/>
+            </svg>
+            <p class="pose texte texte--noir texte--framboise gourde__alerte" style="--x:500;--y:350;--w:900;--t:78">Des microplastiques</p>
+            <p class="pose texte texte--moyen texte--marine gourde__alerte" style="--x:506;--y:448;--w:900;--t:44">dans l'eau en bouteille</p>
+            <p class="pose texte texte--noir texte--marine texte--centre" style="--x:330;--y:40;--w:940;--t:92">On préfère la gourde</p>
+            <p class="pose texte texte--noir texte--turquoise texte--centre" style="--x:350;--y:150;--w:900;--t:48">et l'eau du robinet</p>
+            <img class="pose gourde" style="--x:700;--y:276;--w:196" src="images/v3/gourde.svg" alt="Une gourde">
+            <div class="groupe groupe-robinet" style="--mur-x:1520">
+              <svg class="pose filet" style="--x:1108;--y:556;--w:80;--h:900" viewBox="0 0 100 900" preserveAspectRatio="none" aria-hidden="true">
+                <rect class="filet__corps" width="100" height="900"/>
+                <line class="filet__reflet" x1="30" y1="0" x2="30" y2="900"/>
+                <line class="filet__reflet filet__reflet--fin" x1="72" y1="0" x2="72" y2="900"/>
+              </svg>
+              <img class="pose robinet" style="--x:1094;--y:196;--w:426" src="images/v3/robinet-mural-droite.svg" alt="Un robinet">
+            </div>
+            <span class="pose mur mur--ligne" style="--x:1520;--w:14" aria-hidden="true"></span>
+          </div>
+        </article>
+
+        <article data-scene="mousseur" class="panneau" aria-label="Un mousseur : moins de débit, même confort. Et une douchette économe.">
+          <div class="scene">
+            <svg class="pose filet filet--fort" style="--x:292;--y:300;--w:200;--h:800" viewBox="0 0 100 700" preserveAspectRatio="none" aria-hidden="true">
+              <rect class="filet__corps" width="100" height="700"/>
+              <line class="filet__reflet" x1="24" y1="0" x2="24" y2="700"/>
+              <line class="filet__reflet filet__reflet--fin" x1="70" y1="0" x2="70" y2="700"/>
+            </svg>
+            <svg class="pose filet filet--mousse" style="--x:318;--y:400;--w:150;--h:700" viewBox="0 0 150 700" preserveAspectRatio="none" aria-hidden="true">
+              <rect class="filet__corps" width="150" height="700"/>
+              <line class="filet__ecume" x1="5" y1="0" x2="5" y2="700"/>
+              <line class="filet__ecume filet__ecume--2" x1="145" y1="0" x2="145" y2="700"/>
+              <line class="filet__reflet" x1="40" y1="0" x2="40" y2="700"/>
+              <line class="filet__reflet filet__reflet--fin" x1="80" y1="0" x2="80" y2="700"/>
+              <line class="filet__reflet filet__reflet--fin" x1="112" y1="0" x2="112" y2="700"/>
+              <circle class="filet__bulle" cx="30" cy="0" r="9" style="--d:-0.0s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="93" cy="0" r="10" style="--d:-0.03s"/>
+              <circle class="filet__bulle filet__bulle--lente" cx="121" cy="0" r="10" style="--d:-0.06s"/>
+              <circle class="filet__bulle" cx="116" cy="0" r="12" style="--d:-0.09s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="33" cy="0" r="12" style="--d:-0.11s"/>
+              <circle class="filet__bulle" cx="40" cy="0" r="4" style="--d:-0.14s"/>
+              <circle class="filet__bulle filet__bulle--lente" cx="10" cy="0" r="9" style="--d:-0.17s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="17" cy="0" r="6" style="--d:-0.2s"/>
+              <circle class="filet__bulle" cx="131" cy="0" r="4" style="--d:-0.23s"/>
+              <circle class="filet__bulle" cx="67" cy="0" r="9" style="--d:-0.26s"/>
+              <circle class="filet__bulle filet__bulle--anneau filet__bulle--lente" cx="91" cy="0" r="4" style="--d:-0.29s"/>
+              <circle class="filet__bulle" cx="136" cy="0" r="12" style="--d:-0.31s"/>
+              <circle class="filet__bulle" cx="75" cy="0" r="5" style="--d:-0.34s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="95" cy="0" r="8" style="--d:-0.37s"/>
+              <circle class="filet__bulle filet__bulle--lente" cx="11" cy="0" r="5" style="--d:-0.4s"/>
+              <circle class="filet__bulle" cx="25" cy="0" r="4" style="--d:-0.43s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="69" cy="0" r="12" style="--d:-0.46s"/>
+              <circle class="filet__bulle" cx="106" cy="0" r="9" style="--d:-0.49s"/>
+              <circle class="filet__bulle filet__bulle--lente" cx="73" cy="0" r="6" style="--d:-0.51s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="97" cy="0" r="10" style="--d:-0.54s"/>
+              <circle class="filet__bulle" cx="124" cy="0" r="6" style="--d:-0.57s"/>
+              <circle class="filet__bulle" cx="18" cy="0" r="6" style="--d:-0.6s"/>
+              <circle class="filet__bulle filet__bulle--anneau filet__bulle--lente" cx="36" cy="0" r="5" style="--d:-0.63s"/>
+              <circle class="filet__bulle" cx="24" cy="0" r="10" style="--d:-0.66s"/>
+              <circle class="filet__bulle" cx="83" cy="0" r="9" style="--d:-0.69s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="35" cy="0" r="6" style="--d:-0.71s"/>
+              <circle class="filet__bulle filet__bulle--lente" cx="127" cy="0" r="9" style="--d:-0.74s"/>
+              <circle class="filet__bulle" cx="47" cy="0" r="10" style="--d:-0.77s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="75" cy="0" r="8" style="--d:-0.8s"/>
+              <circle class="filet__bulle" cx="141" cy="0" r="9" style="--d:-0.83s"/>
+              <circle class="filet__bulle filet__bulle--lente" cx="44" cy="0" r="5" style="--d:-0.86s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="29" cy="0" r="10" style="--d:-0.89s"/>
+              <circle class="filet__bulle" cx="8" cy="0" r="5" style="--d:-0.91s"/>
+              <circle class="filet__bulle" cx="82" cy="0" r="12" style="--d:-0.94s"/>
+              <circle class="filet__bulle filet__bulle--anneau filet__bulle--lente" cx="38" cy="0" r="8" style="--d:-0.97s"/>
+              <circle class="filet__bulle" cx="83" cy="0" r="5" style="--d:-1.0s"/>
+              <circle class="filet__bulle" cx="32" cy="0" r="6" style="--d:-1.03s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="92" cy="0" r="8" style="--d:-1.06s"/>
+              <circle class="filet__bulle filet__bulle--lente" cx="54" cy="0" r="7" style="--d:-1.09s"/>
+              <circle class="filet__bulle" cx="41" cy="0" r="6" style="--d:-1.11s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="17" cy="0" r="6" style="--d:-1.14s"/>
+              <circle class="filet__bulle" cx="112" cy="0" r="8" style="--d:-1.17s"/>
+              <circle class="filet__bulle filet__bulle--lente" cx="29" cy="0" r="4" style="--d:-1.2s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="99" cy="0" r="6" style="--d:-1.23s"/>
+              <circle class="filet__bulle" cx="63" cy="0" r="6" style="--d:-1.26s"/>
+              <circle class="filet__bulle" cx="137" cy="0" r="4" style="--d:-1.29s"/>
+              <circle class="filet__bulle filet__bulle--anneau filet__bulle--lente" cx="126" cy="0" r="10" style="--d:-1.31s"/>
+              <circle class="filet__bulle" cx="76" cy="0" r="6" style="--d:-1.34s"/>
+              <circle class="filet__bulle" cx="133" cy="0" r="6" style="--d:-1.37s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="30" cy="0" r="5" style="--d:-1.4s"/>
+              <circle class="filet__bulle filet__bulle--lente" cx="67" cy="0" r="9" style="--d:-1.43s"/>
+              <circle class="filet__bulle" cx="112" cy="0" r="10" style="--d:-1.46s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="16" cy="0" r="7" style="--d:-1.49s"/>
+              <circle class="filet__bulle" cx="15" cy="0" r="7" style="--d:-1.51s"/>
+              <circle class="filet__bulle filet__bulle--lente" cx="96" cy="0" r="4" style="--d:-1.54s"/>
+              <circle class="filet__bulle filet__bulle--anneau" cx="64" cy="0" r="6" style="--d:-1.57s"/>
+            </svg>
+            <img class="pose mousseur-image" style="--x:-250;--y:-30;--w:760" src="images/v3/mousseur.svg" data-integrer="mousseur" alt="Un mousseur vissé au robinet">
+            <p class="pose texte texte--noir texte--marine" style="--x:700;--y:104;--w:880;--t:150">Mousseur</p>
+            <p class="pose texte texte--noir texte--turquoise mousseur__texte" style="--x:710;--y:300;--w:860;--t:36">Moins de débit, même confort</p>
+            <p class="pose texte texte--noir texte--marine douchette__texte" style="--x:710;--y:540;--w:400;--t:42">et douchette<br>économe</p>
+            <svg class="pose pluie pluie--douchette" style="--x:1049;--y:470;--w:137;--h:440" viewBox="0 0 166 420" preserveAspectRatio="none" aria-hidden="true">
+              <line class="pluie__goutte" x1="8.5" y1="0" x2="8.5" y2="68" style="--duree:0.4s;--delai:-0.05s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="7.9" y1="0" x2="7.9" y2="65" style="--duree:0.4s;--delai:-0.15s"/>
+              <line class="pluie__goutte" x1="7.3" y1="0" x2="7.3" y2="51" style="--duree:0.37s;--delai:-0.24s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="8.9" y1="0" x2="8.9" y2="78" style="--duree:0.45s;--delai:-0.41s"/>
+              <line class="pluie__goutte" x1="22.7" y1="0" x2="22.7" y2="45" style="--duree:0.39s;--delai:-0.01s"/>
+              <line class="pluie__goutte" x1="21.7" y1="0" x2="21.7" y2="61" style="--duree:0.4s;--delai:-0.1s"/>
+              <line class="pluie__goutte" x1="18.8" y1="0" x2="18.8" y2="46" style="--duree:0.37s;--delai:-0.21s"/>
+              <line class="pluie__goutte" x1="19.2" y1="0" x2="19.2" y2="53" style="--duree:0.45s;--delai:-0.41s"/>
+              <line class="pluie__goutte" x1="37.9" y1="0" x2="37.9" y2="72" style="--duree:0.44s;--delai:-0.04s"/>
+              <line class="pluie__goutte" x1="34.3" y1="0" x2="34.3" y2="58" style="--duree:0.39s;--delai:-0.14s"/>
+              <line class="pluie__goutte" x1="37.2" y1="0" x2="37.2" y2="54" style="--duree:0.4s;--delai:-0.26s"/>
+              <line class="pluie__goutte" x1="35.7" y1="0" x2="35.7" y2="68" style="--duree:0.44s;--delai:-0.4s"/>
+              <line class="pluie__goutte" x1="51.0" y1="0" x2="51.0" y2="53" style="--duree:0.44s;--delai:-0.04s"/>
+              <line class="pluie__goutte" x1="50.4" y1="0" x2="50.4" y2="78" style="--duree:0.36s;--delai:-0.09s"/>
+              <line class="pluie__goutte" x1="52.4" y1="0" x2="52.4" y2="46" style="--duree:0.4s;--delai:-0.23s"/>
+              <line class="pluie__goutte" x1="52.6" y1="0" x2="52.6" y2="75" style="--duree:0.36s;--delai:-0.28s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="67.4" y1="0" x2="67.4" y2="69" style="--duree:0.38s;--delai:-0.03s"/>
+              <line class="pluie__goutte" x1="67.2" y1="0" x2="67.2" y2="74" style="--duree:0.4s;--delai:-0.11s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="64.8" y1="0" x2="64.8" y2="60" style="--duree:0.36s;--delai:-0.23s"/>
+              <line class="pluie__goutte" x1="65.8" y1="0" x2="65.8" y2="58" style="--duree:0.35s;--delai:-0.28s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="81.5" y1="0" x2="81.5" y2="75" style="--duree:0.36s;--delai:-0.05s"/>
+              <line class="pluie__goutte" x1="83.1" y1="0" x2="83.1" y2="60" style="--duree:0.42s;--delai:-0.16s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="80.1" y1="0" x2="80.1" y2="84" style="--duree:0.39s;--delai:-0.23s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="81.2" y1="0" x2="81.2" y2="84" style="--duree:0.4s;--delai:-0.32s"/>
+              <line class="pluie__goutte" x1="98.7" y1="0" x2="98.7" y2="81" style="--duree:0.43s;--delai:-0.02s"/>
+              <line class="pluie__goutte" x1="100.3" y1="0" x2="100.3" y2="55" style="--duree:0.38s;--delai:-0.12s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="96.7" y1="0" x2="96.7" y2="56" style="--duree:0.44s;--delai:-0.23s"/>
+              <line class="pluie__goutte" x1="99.8" y1="0" x2="99.8" y2="60" style="--duree:0.39s;--delai:-0.32s"/>
+              <line class="pluie__goutte" x1="114.1" y1="0" x2="114.1" y2="52" style="--duree:0.37s;--delai:-0.04s"/>
+              <line class="pluie__goutte" x1="111.4" y1="0" x2="111.4" y2="80" style="--duree:0.42s;--delai:-0.17s"/>
+              <line class="pluie__goutte" x1="111.5" y1="0" x2="111.5" y2="76" style="--duree:0.41s;--delai:-0.23s"/>
+              <line class="pluie__goutte" x1="115.8" y1="0" x2="115.8" y2="48" style="--duree:0.4s;--delai:-0.3s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="129.9" y1="0" x2="129.9" y2="80" style="--duree:0.4s;--delai:-0.01s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="127.2" y1="0" x2="127.2" y2="54" style="--duree:0.45s;--delai:-0.19s"/>
+              <line class="pluie__goutte" x1="126.6" y1="0" x2="126.6" y2="73" style="--duree:0.36s;--delai:-0.19s"/>
+              <line class="pluie__goutte pluie__goutte--pale" x1="128.8" y1="0" x2="128.8" y2="66" style="--duree:0.39s;--delai:-0.33s"/>
+              <line class="pluie__goutte" x1="145.8" y1="0" x2="145.8" y2="56" style="--duree:0.37s;--delai:-0.03s"/>
+              <line class="pluie__goutte" x1="144.0" y1="0" x2="144.0" y2="56" style="--duree:0.41s;--delai:-0.11s"/>
+              <line class="pluie__goutte" x1="143.5" y1="0" x2="143.5" y2="49" style="--duree:0.43s;--delai:-0.27s"/>
+              <line class="pluie__goutte" x1="145.4" y1="0" x2="145.4" y2="69" style="--duree:0.41s;--delai:-0.32s"/>
+              <line class="pluie__goutte" x1="159.0" y1="0" x2="159.0" y2="60" style="--duree:0.38s;--delai:-0.01s"/>
+              <line class="pluie__goutte" x1="158.0" y1="0" x2="158.0" y2="69" style="--duree:0.36s;--delai:-0.11s"/>
+              <line class="pluie__goutte" x1="159.2" y1="0" x2="159.2" y2="71" style="--duree:0.43s;--delai:-0.25s"/>
+              <line class="pluie__goutte" x1="157.4" y1="0" x2="157.4" y2="65" style="--duree:0.38s;--delai:-0.29s"/>
+            </svg>
+            <svg class="pose douchette douchette__flexible" style="--x:1040;--y:330;--w:479;--h:301" viewBox="0 0 383 241" aria-hidden="true">
+              <path class="flexible" d="M377 234.5 C 405 245, 420 275, 412 330 C 400 420, 340 500, 330 720"/>
+            </svg>
+            <img class="pose douchette" style="--x:1040;--y:330;--w:479" src="images/v3/douchette.svg" alt="Une douchette économe">
+          </div>
+        </article>
+
+        <article data-scene="engagement" class="panneau panneau--nuit" data-fond="sombre" aria-label="Je m'engage">
+          <div class="scene">
+            <p class="pose texte texte--gras texte--rose" style="--x:160;--y:110;--w:1200;--t:22">Et toi ?</p>
+            <h3 class="pose texte texte--noir texte--blanc" style="--x:160;--y:140;--w:1200;--t:72">Choisis au moins un geste</h3>
+            <form class="pose engagement" style="--x:160;--y:270;--w:1280">
+              <fieldset class="engagement__groupe">
+                <legend class="masque">Mes gestes pour l'eau</legend>
+                <label class="engagement__choix"><input class="engagement__case" type="checkbox" name="geste" value="douche"><span>Je prends des douches de 5 min</span></label>
+                <label class="engagement__choix"><input class="engagement__case" type="checkbox" name="geste" value="gourde"><span>J'adopte la gourde</span></label>
+                <label class="engagement__choix"><input class="engagement__case" type="checkbox" name="geste" value="mousseur"><span>J'installe un mousseur</span></label>
+                <label class="engagement__choix"><input class="engagement__case" type="checkbox" name="geste" value="compteur"><span>Je fais le test du compteur</span></label>
+              </fieldset>
+              <button class="bouton bouton--accent engagement__bouton" type="submit">Je m'engage</button>
+              <p class="engagement__message" aria-live="polite"></p>
+            </form>
+            <footer class="pose pied" id="sources" style="--x:160;--y:650;--w:1280">
+              <div class="pied__marque">
+                <p class="pied__titre"><img class="pied__goutte" src="images/goutte.svg" alt="">La face cachée de l'eau</p>
+                <p class="pied__texte">Un site réalisé dans le cadre de la SAé 3.03, BUT MMI, pour l'ADEME.</p>
+                <p class="pied__equipe">Gary Meas · Paul Siron · Léa Vergnenègre</p>
+              </div>
+              <div class="pied__sources">
+                <p class="pied__surtitre">Sources</p>
+                <p class="pied__texte">ADEME · Nos Gestes Climat · USGS · OMS / UNICEF · ONU · Agence européenne pour l'environnement · WWF France · notre-environnement.gouv.fr · SISPEA · Anses · Générations Futures · Water Footprint Network</p>
+              </div>
+              <a class="pied__haut" href="#acte-1" data-cible="1">Revoir depuis le début <span aria-hidden="true">↑</span></a>
+            </footer>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <nav class="navigation" aria-label="Actes">
+    <a class="navigation__acte" href="#acte-1" data-cible="1"><span class="navigation__nom">Acte 1 · Le monde</span><span class="navigation__piste"><span class="navigation__remplissage"></span></span></a>
+    <a class="navigation__acte" href="#acte-2" data-cible="2"><span class="navigation__nom">Acte 2 · L'invisible</span><span class="navigation__piste"><span class="navigation__remplissage"></span></span></a>
+    <a class="navigation__acte" href="#acte-3" data-cible="3"><span class="navigation__nom">Acte 3 · Agir</span><span class="navigation__piste"><span class="navigation__remplissage"></span></span></a>
+  </nav>
+  <p class="indice" aria-hidden="true">Fais défiler <span>↓</span></p>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie_light.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-array@3.2.4/dist/d3-array.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-geo@3.1.1/dist/d3-geo.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+  <script src="js/main.js?v=12"></script>
+</body>
+</html>

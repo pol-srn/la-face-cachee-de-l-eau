@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" width="400" height="148" viewBox="0 0 400 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="export-mer-arriere">
+<g id="trac&#195;&#169;">
+<path id="Vector" opacity="0.95" d="M0.5 3C15 0 26 0 40.5 3C55 6 66 6 80.5 3C94.5 0 106 0 120 3C134.5 6 146 6 160 3C174.5 0 185.5 0 200 3C214.5 6 225.5 6 240 3C254 0 265.5 0 280 3C294 6 305.5 6 319.5 3C334 0 345 0 359.5 3C374 6 385 6 399.5 3V147.5H0.5V3Z" fill="url(#paint0_linear_152_2)"/>
+<path id="Vector_2" opacity="0.8" d="M0.5 3C15 0 26 0 40.5 3C55 6 66 6 80.5 3C94.5 0 106 0 120 3C134.5 6 146 6 160 3C174.5 0 185.5 0 200 3C214.5 6 225.5 6 240 3C254 0 265.5 0 280 3C294 6 305.5 6 319.5 3C334 0 345 0 359.5 3C374 6 385 6 399.5 3" stroke-width="1.15" stroke-linejoin="round" stroke="#F8F5FF"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_152_2" x1="0.5" y1="0.75" x2="0.5" y2="147.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#86D3DE"/>
+<stop offset="0.5" stop-color="#5FB0C6"/>
+<stop offset="1" stop-color="#6C8AD2"/>
+</linearGradient>
+</defs>
+</svg>
