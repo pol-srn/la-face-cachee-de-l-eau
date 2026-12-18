@@ -1351,6 +1351,17 @@ a {
   animation-delay: -0.8s;
 }
 
+.cle--attente {
+  cursor: pointer;
+  animation: cle-appel 1.3s ease-in-out infinite;
+}
+
+.cle--attente:focus-visible {
+  outline: 4px solid var(--framboise);
+  outline-offset: 6px;
+  border-radius: var(--rayon-pilule);
+}
+
 .pluie {
   --chute: 770px;
 }
@@ -1610,6 +1621,17 @@ a {
 @keyframes aspirer {
   to {
     stroke-dashoffset: 48;
+  }
+}
+
+@keyframes cle-appel {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0 rgba(168, 42, 120, 0));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 calc(14 * var(--u)) rgba(168, 42, 120, 0.7));
   }
 }
 

@@ -54,6 +54,7 @@ const FIL = {
 };
 const GOUTTE_CENTRE = [800, 430];
 const CROIX = { duree: 0.7, decalage: 0.45, echelle: 0.92 };
+const REPARATION = { attente: 3.4 };
 const BURGER = { chute: 90, duree: 0.7, ease: "back.out(0.6)", decalage: 0.14 };
 const TELEPHONE = { zoom: 2, apparition: 1, fondu: 1.3 };
 const GOUTTE_ZOOM = { point: [1292, 551], chute: 18, echelle: 2.6, duree: 0.75 };
@@ -612,17 +613,27 @@ const ENTREES = {
   },
 
   goutte: (s, tl) => {
-    const textes = s(".texte");
+    const textes = s(".texte:not(.cle__invite)");
+    const invite = s(".cle__invite");
     const boite = s(".lottie")[0];
     const cle = s(".cle");
+    const reparation = REPARATION.attente;
+    cle[0].classList.remove("cle--attente");
     tl.call(() => lireLottie(boite, true), null, 0);
     apparaitre(tl, textes[0], 0.3);
     tl.fromTo(cle, { x: u(950), rotation: -35, transformOrigin: "12% 50%" }, { x: 0, rotation: 0, transformOrigin: "12% 50%", duration: 1.2, ease: "power3.out" }, 1.8);
-    tl.to(cle, { keyframes: { rotation: [0, 24, -18, 24, 0] }, duration: 1.4, ease: "sine.inOut" }, 3.0);
-    tl.to(boite, { opacity: 0, duration: 0.4 }, 3.8);
-    tl.call(() => lireLottie(boite, false), null, 4.2);
-    tl.to(cle, { x: u(950), rotation: -25, duration: 1, ease: "power3.in" }, 4.5);
-    tl.from(textes[1], { scale: 0.6, opacity: 0, transformOrigin: "0% 60%", duration: 0.8, ease: "back.out(1.8)" }, 4.7);
+    apparaitre(tl, invite, 2.7, { y: 16 });
+    tl.call(() => cle[0].classList.add("cle--attente"), null, reparation - 0.01);
+    if (!MOUVEMENT_REDUIT) {
+      tl.addPause(reparation);
+    }
+    tl.call(() => cle[0].classList.remove("cle--attente"), null, reparation + 0.01);
+    tl.to(invite, { opacity: 0, y: u(-12), duration: 0.4, ease: "power2.in" }, reparation);
+    tl.to(cle, { keyframes: { rotation: [0, 24, -18, 24, 0] }, duration: 1.4, ease: "sine.inOut" }, reparation + 0.1);
+    tl.to(boite, { opacity: 0, duration: 0.4 }, reparation + 0.9);
+    tl.call(() => lireLottie(boite, false), null, reparation + 1.3);
+    tl.to(cle, { x: u(950), rotation: -25, duration: 1, ease: "power3.in" }, reparation + 1.6);
+    tl.from(textes[1], { scale: 0.6, opacity: 0, transformOrigin: "0% 60%", duration: 0.8, ease: "back.out(1.8)" }, reparation + 1.8);
   },
 
   prevenir: (s, tl, panneau, contexte) => {
@@ -1584,6 +1595,24 @@ function survoler(elements, echelle, garder = () => false) {
   });
 }
 
+function brancherReparation() {
+  const cle = document.querySelector("[data-scene='goutte'] .cle");
+  const reparer = () => {
+    if (!cle.classList.contains("cle--attente") || !entreeEnCours) {
+      return;
+    }
+    verrouJusqua = 0;
+    entreeEnCours.play();
+  };
+  cle.addEventListener("click", reparer);
+  cle.addEventListener("keydown", (evenement) => {
+    if (evenement.key === "Enter" || evenement.key === " ") {
+      evenement.preventDefault();
+      reparer();
+    }
+  });
+}
+
 function brancherQuiz() {
   survoler(document.querySelectorAll("[data-quiz]"), ECHELLE_SURVOL_QUIZ);
   document.querySelectorAll("[data-quiz]").forEach((choix) => {
@@ -1737,6 +1766,7 @@ async function demarrer() {
   lancerAmbiance();
   brancherNavigation();
   brancherQuiz();
+  brancherReparation();
   brancherAnneau();
   brancherDevine();
   brancherEngagement();
